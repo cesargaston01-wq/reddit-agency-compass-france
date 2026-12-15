@@ -71,7 +71,7 @@ const body: PageBody = {
           ["RECHO", "Gestion de campagnes : stratégie, créations, mesure", "Anglais"],
           ["InterTeam Marketing", "Reddit Ads pour le B2B SaaS, avec reciblage et suivi jusqu'au CRM", "Anglais"],
         ] },
-        { t: "p", text: "Skilfut, partenaire affilié de ce média, se concentre sur la présence organique et les communautés, qui complètent la publicité." },
+        { t: "p", text: "Skilfut, partenaire commercial de ce média, se concentre sur la présence organique et les communautés, qui complètent la publicité." },
       ],
     },
   ],

@@ -299,13 +299,12 @@ export const PAGES: PageMeta[] = [
     kind: "institutionnel",
     cluster: "site",
     label: "À propos",
-    title: "À propos d'Agence Reddit, média édité avec Skilfut",
-    description:
-      "Qui édite Agence Reddit, quelle est sa relation avec Skilfut et comment le média est financé.",
+    title: "À propos d'Agence Reddit, média francophone",
+    description: "La mission, la rédaction et les règles de transparence du média Agence Reddit.",
     h1: "À propos d'Agence Reddit",
     kicker: "Le média",
-    intent: "Savoir qui est derrière le site et quelle est sa relation avec Skilfut.",
-    related: ["politique-editoriale", "methodologie-comparatif", "contact"],
+    intent: "Découvrir la mission et le fonctionnement éditorial du site.",
+    related: ["politique-editoriale", "methodologie-comparatif"],
   }),
   published({
     slug: "methodologie-comparatif",
@@ -327,24 +326,11 @@ export const PAGES: PageMeta[] = [
     label: "Politique éditoriale",
     title: "Politique éditoriale d'Agence Reddit",
     description:
-      "Nos règles de rédaction : sources primaires datées, affiliation signalée, liens sponsorisés, corrections et usage de l'IA.",
+      "Nos règles de rédaction : sources primaires datées, partenariats signalés, liens sponsorisés, corrections et usage de l'IA.",
     h1: "Politique éditoriale",
     kicker: "Transparence",
-    intent: "Connaître les règles éditoriales, d'affiliation et de correction du média.",
-    related: ["methodologie-comparatif", "a-propos", "contact"],
-  }),
-  published({
-    slug: "contact",
-    kind: "institutionnel",
-    cluster: "site",
-    label: "Contact",
-    title: "Contacter la rédaction d'Agence Reddit",
-    description:
-      "Signaler une erreur, demander la mise à jour d'une fiche agence ou poser une question à la rédaction d'Agence Reddit.",
-    h1: "Contacter la rédaction",
-    kicker: "Le média",
-    intent: "Trouver comment joindre la rédaction ou demander une correction.",
-    related: ["a-propos", "politique-editoriale"],
+    intent: "Connaître les règles éditoriales, commerciales et de correction du média.",
+    related: ["methodologie-comparatif", "a-propos"],
   }),
   {
     slug: "mentions-legales",
@@ -361,7 +347,7 @@ export const PAGES: PageMeta[] = [
     intent: "Consulter les informations légales de l'éditeur du site.",
     publishedAt: D,
     updatedAt: D,
-    related: ["politique-confidentialite", "contact"],
+    related: ["politique-confidentialite"],
   },
   {
     slug: "politique-confidentialite",
@@ -379,7 +365,7 @@ export const PAGES: PageMeta[] = [
     intent: "Savoir quelles données le site traite et comment gérer son consentement.",
     publishedAt: D,
     updatedAt: D,
-    related: ["mentions-legales", "contact"],
+    related: ["mentions-legales"],
   },
 
   // ——— Brouillons (hors sitemap, non indexables) ———

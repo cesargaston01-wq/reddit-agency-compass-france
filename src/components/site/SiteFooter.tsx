@@ -25,7 +25,7 @@ const COLUMNS = [
   },
   {
     title: "Le média",
-    links: column(["a-propos", "methodologie-comparatif", "politique-editoriale", "contact", "mentions-legales", "politique-confidentialite"]),
+    links: column(["a-propos", "methodologie-comparatif", "politique-editoriale", "mentions-legales", "politique-confidentialite"]),
   },
 ];
 
@@ -37,11 +37,11 @@ export function SiteFooter({ onOpenCookieSettings }: { onOpenCookieSettings: () 
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">{SITE.tagline}.</p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Média édité en affiliation avec{" "}
             <a href={SKILFUT.website.url} rel="sponsored noopener" target="_blank" className="link-ink">
               Skilfut
-            </a>
-            . Nos comparatifs sont des sélections éditoriales non indépendantes, pas des audits de performances.
+            </a>{" "}
+            bénéficie d'un placement sponsorisé sur ce média. Nos comparatifs sont des sélections éditoriales, pas
+            des audits de performances.
           </p>
         </div>
         {COLUMNS.map((col) => (

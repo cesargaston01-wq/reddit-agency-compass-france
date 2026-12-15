@@ -13,8 +13,8 @@ const body: PageBody = {
         "Les exemples fictifs sont signalés comme des scénarios illustratifs.",
       ] },
     ] },
-    { id: "affiliation", title: "Affiliation et liens sponsorisés", blocks: [
-      { t: "p", text: "Agence Reddit est édité en affiliation avec Skilfut. Les encarts renvoyant vers Skilfut portent la mention « Contenu promotionnel » et leurs liens l'attribut rel=\"sponsored\". La mention d'affiliation est placée à proximité immédiate du classement." },
+    { id: "partenariat", title: "Partenariat commercial et liens sponsorisés", blocks: [
+      { t: "p", text: "Skilfut est partenaire commercial d'Agence Reddit. Les encarts renvoyant vers Skilfut portent la mention « Contenu promotionnel » et leurs liens l'attribut rel=\"sponsored\". Ce partenariat est signalé à proximité immédiate du classement." },
       { t: "p", text: "Nous ne vendons pas de liens et ne publions pas d'articles sponsorisés non signalés." },
     ] },
     { id: "interdits", title: "Ce que nous ne publions pas", blocks: [
@@ -29,7 +29,7 @@ const body: PageBody = {
       { t: "p", text: "Des outils d'IA peuvent assister la rédaction et la mise en forme. Les faits, les chiffres et les sources sont vérifiés avant publication, et la rédaction reste responsable de ce qui est publié." },
     ] },
     { id: "corrections", title: "Dates et corrections", blocks: [
-      { t: "p", text: "Chaque page affiche sa date de publication et de dernière mise à jour. Les erreurs signalées via la page [Contact](/contact/) sont corrigées, et la date de mise à jour est modifiée en conséquence." },
+      { t: "p", text: "Chaque page affiche sa date de publication et de dernière mise à jour. Les erreurs identifiées sont corrigées, et la date de mise à jour est modifiée en conséquence." },
     ] },
   ],
   faq: [],

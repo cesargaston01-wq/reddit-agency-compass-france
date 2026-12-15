@@ -27,7 +27,7 @@ const body: PageBody = {
       { t: "p", text: "En cliquant sur un lien vers une agence, vers Skilfut ou vers Reddit, vous quittez ce site : ces services appliquent leur propre politique de confidentialité." },
     ] },
     { id: "droits", title: "Vos droits", blocks: [
-      { t: "p", text: "Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation concernant vos données, et pouvez introduire une réclamation auprès de la CNIL. Les modalités de contact figureront sur la page [Contact](/contact/)." },
+      { t: "p", text: "Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition et de limitation concernant vos données, et pouvez introduire une réclamation auprès de la CNIL. Les modalités d'exercice de ces droits seront précisées avant l'ouverture publique du site." },
     ] },
   ],
   faq: [],

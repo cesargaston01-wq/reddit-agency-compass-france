@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { AffiliationNotice } from "@/components/content/AffiliationNotice";
+import { SponsoredNotice } from "@/components/content/SponsoredNotice";
 import { FaqList } from "@/components/content/FaqList";
 import { SkilfutCta } from "@/components/content/SkilfutCta";
 import { AgencyComparison } from "@/components/home/AgencyComparison";
@@ -108,7 +108,7 @@ function Index() {
           <h2 id="classement-titre" className={H2}>
             Le Top 6 des agences Reddit
           </h2>
-          <AffiliationNotice />
+          <SponsoredNotice />
         </div>
 
         <div className="mt-8">
@@ -293,7 +293,7 @@ function Index() {
           page="accueil"
           tone="dark"
           title="Un projet sur Reddit ? Parlez-en à Skilfut."
-          text="Skilfut, partenaire de ce média, accompagne les marques francophones sur Reddit : stratégie, acquisition organique, création de subreddit, SEO et GEO."
+          text="Skilfut accompagne les marques francophones sur Reddit : stratégie, acquisition organique, création de subreddit, SEO et GEO."
         />
       </section>
     </>

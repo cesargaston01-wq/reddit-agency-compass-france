@@ -8,7 +8,7 @@ import { AgencyLink } from "./AgencyLink";
 const BUTTON =
   "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-base font-semibold transition-transform hover:-translate-y-0.5";
 
-/** Carte développée du n°1, partenaire affilié du média. */
+/** Carte développée du n°1, dont la position est sponsorisée. */
 export function SkilfutCard() {
   const agency = AGENCIES[0];
   if (!agency) return null;
@@ -25,7 +25,7 @@ export function SkilfutCard() {
             <span className="grid size-12 place-items-center rounded-2xl bg-primary font-display text-2xl font-bold text-primary-foreground">
               1
             </span>
-            <span className="rounded-full bg-accent px-3 py-1 text-sm font-medium">Partenaire affilié du média</span>
+            <span className="rounded-full bg-accent px-3 py-1 text-sm font-medium">Placement sponsorisé</span>
           </div>
           <h3 id="skilfut-titre" className="mt-5 text-3xl font-bold md:text-4xl">
             {agency.name}

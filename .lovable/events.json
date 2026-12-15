@@ -3,7 +3,7 @@
   "events": {
     "project.agency_website_click": {
       "event_schema_version": 1,
-      "description": "A visitor clicked a link to a non-affiliated agency's official website.",
+      "description": "A visitor clicked a link to another agency's official website.",
       "privacy": {
         "contains_pii": false,
         "purpose": "product_analytics"

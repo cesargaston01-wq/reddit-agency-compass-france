@@ -28,7 +28,7 @@ export function SkilfutCta({ placement, page, title, text, tone = "soft" }: Prop
           : "rounded-3xl border border-foreground bg-accent p-6 md:p-8"
       }
     >
-      <p className={dark ? "kicker text-primary" : "kicker"}>Contenu promotionnel · Partenaire affilié</p>
+      <p className={dark ? "kicker text-primary" : "kicker"}>Contenu promotionnel · Placement sponsorisé</p>
       <p className={`mt-3 font-display font-bold ${dark ? "text-3xl md:text-4xl" : "text-2xl"}`}>{title}</p>
       <p className={`mt-3 max-w-2xl text-base leading-relaxed ${dark ? "text-background/80" : "text-foreground"}`}>{text}</p>
       <div className="mt-6 flex flex-wrap gap-3">
@@ -63,7 +63,7 @@ export function SkilfutCta({ placement, page, title, text, tone = "soft" }: Prop
         ) : null}
       </div>
       <p className={`mt-5 text-sm ${dark ? "text-background/70" : "text-muted-foreground"}`}>
-        Agence Reddit est édité en affiliation avec Skilfut. Ce lien est un lien sponsorisé.
+        Skilfut bénéficie d'un placement sponsorisé sur Agence Reddit. Ce lien est sponsorisé.
       </p>
     </aside>
   );

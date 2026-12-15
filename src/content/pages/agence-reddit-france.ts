@@ -58,9 +58,9 @@ const body: PageBody = {
       id: "acteurs",
       title: "Les agences présentes sur le marché francophone",
       blocks: [
-        { t: "p", text: "Dans notre [comparatif](/), trois agences travaillent en français : Skilfut, partenaire affilié de ce média, Redd Agency et Netcord. Les trois autres agences comparées sont anglophones et visent surtout l'Amérique du Nord et l'international." },
+        { t: "p", text: "Dans notre [comparatif](/), trois agences travaillent en français : Skilfut, partenaire commercial de ce média, Redd Agency et Netcord. Les trois autres agences comparées sont anglophones et visent surtout l'Amérique du Nord et l'international." },
         { t: "table", caption: "Agences francophones du comparatif, d'après leurs sites officiels", head: ["Agence", "Positionnement déclaré"], rows: [
-          ["Skilfut (partenaire affilié)", "Agence Reddit : stratégie, animation communautaire, e-réputation, création de subreddit"],
+          ["Skilfut (partenaire commercial)", "Agence Reddit : stratégie, animation communautaire, e-réputation, création de subreddit"],
           ["Redd Agency", "Agence Reddit et GEO : contenu organique, gestion de subreddits"],
           ["Netcord", "Agence de communautés : présence organique et GEO, Reddit Ads, subreddit de marque"],
         ] },

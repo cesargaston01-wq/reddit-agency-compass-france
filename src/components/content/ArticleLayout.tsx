@@ -6,7 +6,7 @@ import type { PageBody, PageMeta } from "@/content/types";
 import { formatDate } from "@/lib/dates";
 import type { Crumb } from "@/lib/seo";
 
-import { AffiliationNotice } from "./AffiliationNotice";
+import { SponsoredNotice } from "./SponsoredNotice";
 import { Blocks } from "./Blocks";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { FaqList } from "./FaqList";
@@ -56,7 +56,7 @@ export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: Pa
 
           {page.cluster === "agences" ? (
             <div className="mt-6">
-              <AffiliationNotice compact />
+              <SponsoredNotice compact />
             </div>
           ) : null}
 

@@ -44,8 +44,8 @@ describe("classement", () => {
     expect(AGENCIES.map((agency) => agency.rank)).toEqual([1, 2, 3, 4, 5, 6]);
   });
 
-  it("ne déclare une affiliation que pour Skilfut", () => {
-    expect(AGENCIES.filter((agency) => agency.relation === "affiliation").map((agency) => agency.name)).toEqual(["Skilfut"]);
+  it("ne déclare un placement sponsorisé que pour Skilfut", () => {
+    expect(AGENCIES.filter((agency) => agency.relation === "sponsorise").map((agency) => agency.name)).toEqual(["Skilfut"]);
     expect(SKILFUT.website.url).toBe("https://skilfut.com/");
   });
 
@@ -78,6 +78,10 @@ describe("statuts et indexabilité", () => {
   it("n'a pas de page dupliquant l'accueil", () => {
     expect(getPage("meilleures-agences-reddit")).toBeUndefined();
     expect(REDIRECT_ALIASES["/meilleures-agences-reddit/"]).toBe("/");
+  });
+
+  it("ne publie pas de page Contact", () => {
+    expect(getPage("contact")).toBeUndefined();
   });
 
   it("donne à chaque page un titre, une description et un H1 uniques", () => {

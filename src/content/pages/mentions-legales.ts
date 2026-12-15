@@ -7,7 +7,7 @@ const body: PageBody = {
   sections: [
     { id: "editeur", title: "Éditeur du site", blocks: [
       { t: "note", title: "À compléter avant mise en ligne", text: "Dénomination ou nom de l'éditeur, forme juridique, adresse, numéro d'immatriculation, directeur de la publication et moyen de contact. Ces informations n'ont pas été communiquées et ne sont pas inventées." },
-      { t: "p", text: "Le site est édité en affiliation avec Skilfut ; la nature exacte de ce lien juridique sera précisée ici." },
+      { t: "p", text: "Skilfut est partenaire commercial du média ; les informations juridiques de l'éditeur seront précisées ici avant la mise en ligne." },
     ] },
     { id: "hebergeur", title: "Hébergeur", blocks: [
       { t: "note", title: "À compléter avant mise en ligne", text: "Nom, adresse et moyen de contact de l'hébergeur du site." },
