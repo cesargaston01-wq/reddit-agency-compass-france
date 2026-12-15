@@ -58,10 +58,10 @@ function Index() {
     <>
       {/* Hero court : le classement est visible dès le premier écran. */}
       <section className="border-b border-border">
-        <div className="container-page grid gap-8 py-10 md:py-14 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-center">
-          <div>
+        <div className="container-page grid grid-cols-[minmax(0,1fr)] gap-8 py-10 md:py-14 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-center">
+          <div className="min-w-0">
             <p className="kicker">Comparatif · édition 2027</p>
-            <h1 className="mt-4 text-4xl font-bold leading-[1.05] md:text-6xl">{HOME.h1}</h1>
+            <h1 className="mt-4 text-[2.1rem] font-bold leading-[1.08] md:text-6xl">{HOME.h1}</h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
               Six agences spécialisées, comparées sur leurs prestations déclarées : marketing Reddit, SEO, GEO,
               création de subreddit et Reddit Ads.
@@ -72,7 +72,7 @@ function Index() {
             </p>
           </div>
 
-          <nav aria-label="Classement en un coup d'œil" className="rounded-3xl border-2 border-foreground bg-card p-5 md:p-6">
+          <nav aria-label="Classement en un coup d'œil" className="min-w-0 rounded-3xl border-2 border-foreground bg-card p-5 md:p-6">
             <p className="font-display text-sm font-semibold uppercase tracking-widest text-muted-foreground">
               Le classement
             </p>
@@ -81,7 +81,7 @@ function Index() {
                 <li key={agency.slug}>
                   <a
                     href={`#${agency.slug}`}
-                    className={`flex items-center gap-3 rounded-xl px-3 py-2 hover:bg-accent ${agency.rank === 1 ? "bg-accent" : ""}`}
+                    className={`flex min-w-0 items-center gap-3 rounded-xl px-3 py-2 hover:bg-accent ${agency.rank === 1 ? "bg-accent" : ""}`}
                   >
                     <span
                       className={`grid size-8 shrink-0 place-items-center rounded-lg font-display text-sm font-bold ${
@@ -92,7 +92,7 @@ function Index() {
                     </span>
                     <span className="min-w-0">
                       <span className="block font-display font-semibold leading-tight">{agency.name}</span>
-                      <span className="block truncate text-sm text-muted-foreground">{agency.specialty}</span>
+                      <span className="block text-sm leading-snug text-muted-foreground">{agency.specialty}</span>
                     </span>
                   </a>
                 </li>

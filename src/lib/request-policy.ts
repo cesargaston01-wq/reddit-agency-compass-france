@@ -5,7 +5,7 @@ export function isProductionHost(hostname: string): boolean {
   return hostname.toLowerCase() === PRODUCTION_HOST;
 }
 
-const SKIP_PREFIXES = ["/api/", "/_", "/@", "/src/", "/node_modules/", "/assets/"];
+const SKIP_PREFIXES = ["/api/", "/cdn-cgi/", "/_", "/@", "/src/", "/node_modules/", "/assets/"];
 
 /**
  * Renvoie l'URL de destination d'une redirection 301, ou `null` si l'URL est déjà canonique.

@@ -25,7 +25,7 @@ export interface Destination {
   verifiedAt: string;
 }
 
-/** Destinations Skilfut. Seule la page d'accueil est confirmée. */
+/** Destinations Skilfut confirmées par l'éditeur. Toute autre URL doit être vérifiée avant ajout. */
 export const SKILFUT: {
   name: string;
   website: Destination;
@@ -34,8 +34,8 @@ export const SKILFUT: {
 } = {
   name: "Skilfut",
   website: { url: "https://skilfut.com/", verifiedAt: "2026-12-15" },
-  // À renseigner après validation : lien de prise de rendez-vous. Masqué tant que `null`.
-  booking: null,
+  // Lien de prise de rendez-vous validé par l'éditeur (affiché sur skilfut.com). `null` masque le bouton.
+  booking: { url: "https://calendly.com/cesar31/cesar", verifiedAt: "2026-12-15" },
   // À renseigner après validation : page d'études de cas. Masquée tant que `null`.
   caseStudies: null,
 };

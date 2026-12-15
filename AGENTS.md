@@ -28,3 +28,14 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Content is a file-based CMS: page metadata in `src/content/registry.ts`, bodies in `src/content/pages/<slug>.ts` (lazy-loaded one at a time), agencies in `src/content/agencies.ts`, sources in `src/content/sources.ts`. Why: one place decides status, sitemap and indexability.
+- A page is public only with `status: "publie"`; `brouillon`/`revision` pages 404 on the production host and are never in the sitemap. `noindex: true` serves a page but keeps it out of the index and sitemap. Why: drafts must never leak.
+- Every external partner URL lives in `src/config/site.ts`; a `null` destination hides its button. Never hard-code a partner URL in a component. Why: links must be verified before display.
+- Only the production host (`PRODUCTION_HOST` in `src/lib/request-policy.ts`) is indexable; `src/server.ts` adds `X-Robots-Tag: noindex` elsewhere and issues the 301s (www, missing trailing slash, uppercase, merged intents). Why: staging must not be indexed and URLs have one canonical form.
+- All internal links go through `PageLink` and all page heads through `buildHead` in `src/lib/seo.ts` (absolute canonical on the apex HTTPS domain). Router uses `trailingSlash: "always"`.
+- Analytics events are emitted inline with `window.__lovableEvents?.track?.("project.<name>", …)` and mirrored by `sendToThirdPartyAnalytics`; register each in `.lovable/events.json`.
+- No ratings, prices, results or testimonials without a primary source; Skilfut links use `rel="sponsored"` and a visible promotional label.
+- Colors and fonts are tokens in `src/styles.css`; text on the orange primary is dark (white fails AA).

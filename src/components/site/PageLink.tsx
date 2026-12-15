@@ -26,20 +26,20 @@ export function PageLink({ slug, className, activeClassName, onClick, children }
   }
   if (slug === "guides") {
     return (
-      <Link to="/guides" {...shared}>
+      <Link to="/guides/" {...shared}>
         {children}
       </Link>
     );
   }
   if (slug === "brouillons") {
     return (
-      <Link to="/brouillons" {...shared}>
+      <Link to="/brouillons/" {...shared}>
         {children}
       </Link>
     );
   }
   return (
-    <Link to="/$slug" params={{ slug }} {...shared}>
+    <Link to="/$slug/" params={{ slug }} {...shared}>
       {children}
     </Link>
   );

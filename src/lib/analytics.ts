@@ -2,9 +2,6 @@ import { ANALYTICS } from "@/config/site";
 
 declare global {
   interface Window {
-    __lovableEvents?: {
-      track?: (event: string, properties?: Record<string, unknown>) => string | null;
-    };
     gtag?: (...args: unknown[]) => void;
   }
 }

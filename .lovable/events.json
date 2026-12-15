@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.agency_website_click": {
+      "event_schema_version": 1,
+      "description": "A visitor clicked a link to a non-affiliated agency's official website.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "agency": {
+            "type": "string"
+          },
+          "placement": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "agency",
+          "placement"
+        ],
+        "type": "object"
+      }
+    },
+    "project.comparison_interaction": {
+      "event_schema_version": 1,
+      "description": "A visitor used a control of the agency comparison table, such as the need filter.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "interaction": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "interaction",
+          "value"
+        ],
+        "type": "object"
+      }
+    },
+    "project.related_article_click": {
+      "event_schema_version": 1,
+      "description": "A visitor clicked a related article card at the end of a page.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "from": {
+            "type": "string"
+          },
+          "to": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "from",
+          "to"
+        ],
+        "type": "object"
+      }
+    },
+    "project.skilfut_booking_click": {
+      "event_schema_version": 1,
+      "description": "A visitor clicked the Skilfut appointment booking link.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "page": {
+            "type": "string"
+          },
+          "placement": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "placement",
+          "page"
+        ],
+        "type": "object"
+      }
+    },
+    "project.skilfut_case_study_click": {
+      "event_schema_version": 1,
+      "description": "A visitor clicked one of the Skilfut community case links.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "case": {
+            "type": "string"
+          },
+          "placement": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "case",
+          "placement"
+        ],
+        "type": "object"
+      }
+    },
+    "project.skilfut_website_click": {
+      "event_schema_version": 1,
+      "description": "A visitor clicked a link to the Skilfut website.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "additionalProperties": false,
+        "properties": {
+          "page": {
+            "type": "string"
+          },
+          "placement": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "placement",
+          "page"
+        ],
+        "type": "object"
+      }
+    }
+  }
+}
