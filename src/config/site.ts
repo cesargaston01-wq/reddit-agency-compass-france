@@ -29,6 +29,8 @@ export const SKILFUT: {
   website: Destination;
   booking: Destination | null;
   caseStudies: Destination | null;
+  /** Pages de prestation vérifiées. `null` : le bouton pointe vers l'accueil de Skilfut. */
+  services: { seo: Destination | null };
 } = {
   name: "Skilfut",
   website: { url: "https://skilfut.com/", verifiedAt: "2026-12-15" },
@@ -36,6 +38,8 @@ export const SKILFUT: {
   booking: { url: "https://calendly.com/cesar31/cesar", verifiedAt: "2026-12-15" },
   // À renseigner après validation : page d'études de cas. Masquée tant que `null`.
   caseStudies: null,
+  // Page « Agence Reddit référencement » : HTTP 200 et contenu vérifiés le 15/12/2026.
+  services: { seo: { url: "https://skilfut.com/agence-reddit-referencement/", verifiedAt: "2026-12-15" } },
 };
 
 /** Mesure d'audience tierce optionnelle. Aucun identifiant n'est fourni par défaut. */

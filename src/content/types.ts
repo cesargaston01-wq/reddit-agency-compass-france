@@ -68,7 +68,7 @@ export interface PageMeta {
   pillar?: string;
   related: string[];
   /** Encart Skilfut contextualisé. */
-  cta?: { title: string; text: string };
+  cta?: { title: string; text: string; /** Page de prestation Skilfut vérifiée (clé de `SKILFUT.services`). */ service?: "seo" };
   /** Page servie mais exclue de l'index et du sitemap (ex. page légale incomplète). */
   noindex?: boolean;
   /** Brouillon fusionné dans une autre page (intention redondante). */

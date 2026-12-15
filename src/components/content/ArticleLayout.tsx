@@ -1,6 +1,6 @@
 import { Art } from "@/components/site/Art";
 import { PageLink } from "@/components/site/PageLink";
-import { SITE } from "@/config/site";
+import { SITE, SKILFUT } from "@/config/site";
 import { getPage } from "@/content/registry";
 import type { PageBody, PageMeta } from "@/content/types";
 import { formatDate } from "@/lib/dates";
@@ -17,6 +17,7 @@ import { SourceList } from "./SourceList";
 export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: PageBody; crumbs: Crumb[] }) {
   const pillar = page.pillar ? getPage(page.pillar) : undefined;
   const editorial = page.kind !== "institutionnel";
+  const service = page.cta?.service ? SKILFUT.services[page.cta.service] : null;
   const toc = [
     ...body.sections.map((section) => ({ id: section.id, title: section.title })),
     ...(body.faq.length ? [{ id: "faq", title: "Questions fréquentes" }] : []),
@@ -77,7 +78,14 @@ export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: Pa
 
           {page.cta ? (
             <div className="mt-12">
-              <SkilfutCta placement="article" page={page.slug} title={page.cta.title} text={page.cta.text} />
+              <SkilfutCta
+                placement="article"
+                page={page.slug}
+                title={page.cta.title}
+                text={page.cta.text}
+                href={service?.url}
+                label={service ? "Voir l'offre de Skilfut" : undefined}
+              />
             </div>
           ) : null}
 
@@ -108,6 +116,15 @@ export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: Pa
                 À lire ensuite
               </h2>
               <RelatedArticles from={page.slug} slugs={page.related} />
+              {editorial ? (
+                <p className="mt-6 text-base">
+                  Vous cherchez un prestataire ? Consultez notre{" "}
+                  <PageLink slug="" className="link-ink">
+                    comparatif des agences Reddit
+                  </PageLink>
+                  .
+                </p>
+              ) : null}
             </section>
           ) : null}
         </div>
@@ -128,6 +145,14 @@ export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: Pa
                 ))}
               </ol>
             </nav>
+            {editorial ? (
+              <div className="rounded-2xl border border-border bg-card p-5">
+                <p className="kicker">Comparatif</p>
+                <PageLink slug="" className="mt-2 block font-display text-lg font-semibold underline-offset-4 hover:underline">
+                  Top 6 des agences Reddit
+                </PageLink>
+              </div>
+            ) : null}
             {pillar ? (
               <div className="rounded-2xl bg-accent p-5">
                 <p className="kicker">Guide de référence</p>

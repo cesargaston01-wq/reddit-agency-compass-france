@@ -24,6 +24,7 @@ const DRAFTS = [
   "developper-communaute-reddit", "prix-reddit-ads", "reddit-ads-b2b", "reddit-ads-vs-google-ads",
   "reddit-ads-vs-meta-ads", "comprendre-reddit", "comment-fonctionne-reddit", "subreddit-definition",
   "karma-reddit", "thread-reddit", "statistiques-reddit",
+  "annuaire-subreddits-francophones", "observatoire-reddit-france",
 ];
 
 function allText(body: PageBody): string[] {
@@ -64,10 +65,10 @@ describe("classement", () => {
   });
 
   it("utilise le titre et la description exacts de l'accueil", () => {
-    expect(HOME.title).toBe("Agence Reddit : Top 6 des meilleures agences en 2027");
+    expect(HOME.title).toBe("Agence Reddit : Top 6 des meilleures agences");
     expect(HOME.h1).toBe(HOME.title);
     expect(HOME.description).toBe(
-      "Comparez les 6 meilleures agences Reddit en 2027 : marketing Reddit, SEO, GEO, création de subreddit et Reddit Ads. Trouvez votre agence spécialisée.",
+      "Comparez les 6 meilleures agences Reddit : marketing Reddit, SEO, GEO, création de subreddit et Reddit Ads. Trouvez votre agence spécialisée.",
     );
   });
 });
@@ -77,7 +78,7 @@ describe("statuts et indexabilité", () => {
     for (const slug of PRIORITY) expect(getPage(slug)?.status, slug).toBe("publie");
   });
 
-  it("garde les 18 brouillons hors des pages publiées et du sitemap", () => {
+  it("garde les 20 brouillons hors des pages publiées et du sitemap", () => {
     expect(DRAFT_PAGES.map((page) => page.slug).sort()).toEqual([...DRAFTS].sort());
     const indexable = new Set(INDEXABLE_PAGES.map((page) => page.slug));
     for (const slug of DRAFTS) expect(indexable.has(slug), slug).toBe(false);
@@ -160,6 +161,20 @@ describe("règles d'URL", () => {
     expect(redirect("https://agencereddit.com/sitemap.xml")).toBeNull();
     expect(redirect("https://agencereddit.com/favicon.svg")).toBeNull();
     expect(redirect("https://agencereddit.com/_serverFn/abc")).toBeNull();
+  });
+
+  it("redirige HTTP vers HTTPS sur le domaine de production uniquement", () => {
+    expect(redirect("http://agencereddit.com/reddit-seo/")).toBe("https://agencereddit.com/reddit-seo/");
+    expect(redirect("http://www.agencereddit.com/Reddit-SEO")).toBe("https://agencereddit.com/reddit-seo/");
+    expect(redirect("http://localhost:8080/reddit-seo/")).toBeNull();
+    // Un proxy qui transmet la requête en HTTP mais signale HTTPS ne doit pas boucler.
+    expect(canonicalRedirect(new URL("http://agencereddit.com/"), REDIRECT_ALIASES, "https")).toBeNull();
+  });
+
+  it("garde l'accueil intemporel, sans millésime", async () => {
+    const texts = [HOME.title, HOME.h1, HOME.description, ...HOME_FAQ.flatMap((item) => [item.q, item.a])];
+    for (const text of texts) expect(text).not.toMatch(/20\d\d/);
+    for (const page of PUBLISHED_PAGES) expect(page.title, page.slug).not.toMatch(/en 20\d\d/);
   });
 
   it("ne redirige pas un brouillon fusionné vers une page non publiée", () => {

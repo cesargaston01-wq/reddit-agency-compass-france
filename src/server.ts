@@ -3,7 +3,7 @@ import "./lib/error-capture";
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 import { REDIRECT_ALIASES } from "./content/redirects";
-import { canonicalRedirect, isProductionHost } from "./lib/request-policy";
+import { canonicalRedirect, clientScheme, isProductionHost } from "./lib/request-policy";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -54,7 +54,7 @@ export default {
     try {
       const url = new URL(request.url);
       if (request.method === "GET" || request.method === "HEAD") {
-        const target = canonicalRedirect(url, REDIRECT_ALIASES);
+        const target = canonicalRedirect(url, REDIRECT_ALIASES, clientScheme(request));
         if (target) return new Response(null, { status: 301, headers: { location: target } });
       }
       const handler = await getServerEntry();

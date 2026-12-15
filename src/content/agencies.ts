@@ -147,7 +147,7 @@ export const SKILFUT_CASES = [
     type: "Communauté thématique",
     members: "10 000 membres",
     impressions: "environ 50 000 impressions par semaine",
-    note: "Communauté consacrée à l'optimisation pour les moteurs génératifs.",
+    note: "Communauté consacrée au GEO, l'optimisation de la visibilité dans les réponses des moteurs génératifs.",
   },
   {
     id: "entrepreneurs-fr",
@@ -156,7 +156,7 @@ export const SKILFUT_CASES = [
     type: "Communauté thématique francophone",
     members: "2 500 membres en 6 mois",
     impressions: "40 000 impressions (période non précisée)",
-    note: "Communauté francophone d'entrepreneurs.",
+    note: "Communauté francophone d'échanges entre entrepreneurs. La croissance déclarée porte sur six mois ; la période des impressions n'a pas été précisée.",
   },
   {
     id: "proposaltips",
@@ -165,7 +165,7 @@ export const SKILFUT_CASES = [
     type: "Communauté thématique, secteur du mariage",
     members: "500 membres",
     impressions: "60 000 impressions par semaine",
-    note: "Communauté thématique autour des demandes en mariage.",
+    note: "Communauté non rattachée à une marque, autour des demandes en mariage (secteur du mariage).",
   },
   {
     id: "superprof",
@@ -174,6 +174,6 @@ export const SKILFUT_CASES = [
     type: "Communauté brandée",
     members: "plus de 1 000 membres",
     impressions: "7 000 impressions par semaine",
-    note: "Subreddit de marque.",
+    note: "Subreddit de marque, qui porte le nom de Superprof.",
   },
 ] as const;

@@ -56,6 +56,7 @@ const body: PageBody = {
           "À qui appartiennent les comptes et la communauté à la fin du contrat ?",
           "Quelle est la durée d'engagement et le préavis ?",
         ] },
+        { t: "exemple", title: "Un brief qui fait gagner du temps", text: "Une marque de compléments pour sportifs envoie à trois agences le même document : ses trois objectifs classés par priorité, les communautés où elle est déjà citée, le nom de l'expert interne disponible pour répondre et ce qu'elle refuse (comptes anonymes, avis rédigés). Les réponses deviennent comparables, et les agences qui proposent malgré tout des comptes non identifiés s'éliminent d'elles-mêmes. Scénario illustratif." },
       ],
     },
     {

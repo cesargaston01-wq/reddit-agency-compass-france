@@ -28,6 +28,7 @@ const body: PageBody = {
         { t: "p", text: "Chaque publication et chaque commentaire peut recevoir un vote positif (upvote) ou négatif (downvote). Ces votes influencent ce que les autres voient." },
         { t: "def", term: "Karma", text: "Score affiché sur le profil, reflet des votes reçus sur ses publications et commentaires. Selon l'aide de Reddit, c'est une approximation : votes et karma ne correspondent pas un pour un." },
         { t: "p", text: "Certaines communautés exigent un minimum de karma pour publier, afin de limiter le spam. Reddit conseille de ne pas chercher à accumuler du karma mais de contribuer utilement." },
+        { t: "exemple", title: "Deux réponses à la même question", text: "Dans une communauté consacrée au vélo, un membre demande quel antivol choisir. Une première réponse recopie une fiche produit avec un lien ; une seconde explique, par expérience, ce qui distingue deux types d'antivols et dans quels cas chacun suffit. La seconde reçoit des votes positifs et remonte en tête du fil ; la première, perçue comme promotionnelle, descend ou est retirée par la modération. Scénario illustratif." },
       ],
     },
     {

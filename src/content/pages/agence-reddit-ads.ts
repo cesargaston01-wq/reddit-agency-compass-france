@@ -31,6 +31,7 @@ const body: PageBody = {
           ["Équipe déjà à l'aise avec d'autres régies", "En interne, avec un audit ponctuel"],
         ] },
         { t: "p", text: "Le budget quotidien minimum indiqué par Reddit Ads est de 5 dollars : rien n'empêche de tester seul avant de déléguer." },
+        { t: "exemple", title: "Une boutique en ligne qui teste le canal", text: "Une boutique de matériel de randonnée veut savoir si Reddit Ads mérite sa place à côté de ses campagnes existantes. Elle lance seule une première campagne sur deux communautés, avec un suivi des conversions en place. Si le test est concluant et que le nombre de campagnes, de ciblages et de créations à maintenir augmente, la délégation à une agence devient pertinente ; pas avant. Scénario illustratif." },
       ],
     },
     {

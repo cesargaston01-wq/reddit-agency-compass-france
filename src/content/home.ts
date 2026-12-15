@@ -62,8 +62,8 @@ export const COST_FACTORS = [
 
 export const HOME_FAQ: Faq[] = [
   {
-    q: "Qu'est-ce qu'une agence Reddit ?",
-    a: "Une agence Reddit est un prestataire qui aide une marque à être présente sur Reddit : participation aux discussions, création et animation de subreddits, travail de la visibilité dans Google et dans les réponses des IA, ou gestion de campagnes Reddit Ads. Toutes ne couvrent pas l'ensemble de ces leviers.",
+    q: "Combien de temps faut-il pour obtenir des résultats sur Reddit ?",
+    a: "Il n'existe pas de délai garanti. Une campagne Reddit Ads produit des données dès sa diffusion, alors qu'une présence organique ou un subreddit se construisent sur plusieurs mois de contributions régulières. Faites préciser à l'agence le calendrier, les étapes et les indicateurs suivis. Voir notre guide sur la [création d'un subreddit](/creation-subreddit/).",
   },
   {
     q: "Pourquoi Skilfut est-elle classée première ?",

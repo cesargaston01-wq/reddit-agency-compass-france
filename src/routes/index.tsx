@@ -39,7 +39,7 @@ export const Route = createFileRoute("/")({
         },
         itemListLd(
           "/",
-          "Top 6 des agences Reddit en 2027",
+          "Top 6 des meilleures agences Reddit",
           AGENCIES.map((agency) => ({
             name: agency.name,
             ...(agency.relation === "edition" ? { url: agency.url } : {}),
@@ -61,8 +61,11 @@ function Index() {
       <section className="border-b border-border">
         <div className="container-page grid grid-cols-[minmax(0,1fr)] gap-8 py-10 md:py-14 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,1fr)] lg:items-center">
           <div className="min-w-0">
-            <p className="kicker">Comparatif · édition 2027</p>
-            <h1 className="mt-4 text-[2.1rem] font-bold leading-[1.08] md:text-6xl">{HOME.h1}</h1>
+            <p className="kicker">Comparatif</p>
+            <h1 className="mt-4 text-[2.1rem] font-bold leading-[1.08] md:text-6xl">
+              {/* « Agence Reddit : » reste sur une ligne, sans modifier le texte du H1. */}
+              <span className="whitespace-nowrap">{HOME.h1.split(" : ")[0]} :</span> {HOME.h1.split(" : ")[1]}
+            </h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground">
               Six agences spécialisées, comparées sur leurs prestations déclarées : marketing Reddit, SEO, GEO,
               création de subreddit et Reddit Ads.
@@ -108,6 +111,12 @@ function Index() {
         <h2 id="classement-titre" className={H2}>
           Le Top 6 des agences Reddit
         </h2>
+        <p className="mt-3 text-sm text-muted-foreground">
+          Classement mis à jour le <time dateTime={HOME.updatedAt}>{formatDate(HOME.updatedAt)}</time> ·{" "}
+          <PageLink slug="methodologie-comparatif" className="link-ink">
+            Méthodologie du comparatif
+          </PageLink>
+        </p>
 
         <div className="mt-8">
           <SkilfutCard />
@@ -157,6 +166,59 @@ function Index() {
             </li>
           ))}
         </ol>
+      </section>
+
+      {/* Définition */}
+      <section id="definition" aria-labelledby="definition-titre" className="container-page pb-12 md:pb-16">
+        <div className="grid gap-8 rounded-3xl border border-border bg-card p-6 md:p-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)]">
+          <h2 id="definition-titre" className={H2}>
+            Qu'est-ce qu'une agence Reddit ?
+          </h2>
+          <div className="grid gap-4 text-base leading-relaxed">
+            <p>
+              Une agence Reddit est un prestataire qui aide une marque à être présente sur Reddit sans enfreindre les
+              règles de ses communautés. Selon les agences, le travail porte sur un ou plusieurs leviers, que nos guides
+              détaillent un par un.
+            </p>
+            <ul className="grid list-disc gap-2 pl-5">
+              <li>
+                <PageLink slug="marketing-reddit" className="link-ink">
+                  Le marketing Reddit
+                </PageLink>{" "}
+                organique : contribuer aux discussions existantes depuis des comptes identifiés.
+              </li>
+              <li>
+                <PageLink slug="creation-subreddit" className="link-ink">
+                  La création d'un subreddit
+                </PageLink>
+                , de marque ou thématique, puis son animation et sa modération.
+              </li>
+              <li>
+                <PageLink slug="reddit-seo" className="link-ink">
+                  Le Reddit SEO
+                </PageLink>{" "}
+                et le{" "}
+                <PageLink slug="reddit-geo" className="link-ink">
+                  GEO
+                </PageLink>
+                {" "}: travailler les discussions visibles dans Google et reprises dans les réponses des IA.
+              </li>
+              <li>
+                <PageLink slug="reddit-ads" className="link-ink">
+                  Reddit Ads
+                </PageLink>
+                , la régie publicitaire de la plateforme.
+              </li>
+            </ul>
+            <p>
+              Toutes les agences ne couvrent pas l'ensemble de ces leviers : le tableau ci-dessous indique ce que chacune
+              annonce. Si vous découvrez la plateforme, commencez par{" "}
+              <PageLink slug="reddit-c-est-quoi" className="link-ink">
+                Reddit, c'est quoi ?
+              </PageLink>
+            </p>
+          </div>
+        </div>
       </section>
 
       {/* Tableau */}
@@ -282,7 +344,7 @@ function Index() {
           page="accueil"
           tone="dark"
           title="Un projet sur Reddit ? Parlez-en à Skilfut."
-          text="Skilfut accompagne les marques francophones sur Reddit : stratégie, acquisition organique, création de subreddit, SEO et GEO."
+          text="Skilfut accompagne les marques francophones sur Reddit : stratégie, acquisition organique, création de subreddit, SEO, GEO et Reddit Ads."
         />
       </section>
     </>

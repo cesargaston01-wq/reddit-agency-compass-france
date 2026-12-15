@@ -39,6 +39,7 @@ const body: PageBody = {
           "Les contenus préparés (règles, guides) doivent vous être cédés.",
           "Une clause de réversibilité doit prévoir la passation en fin de contrat.",
         ] },
+        { t: "exemple", title: "Une enseigne de jardinage", text: "L'enseigne crée elle-même le compte qui ouvre le subreddit, puis ajoute l'agence comme modératrice. Le contrat prévoit que les règles, le wiki et les visuels appartiennent à l'enseigne. À la fin de la mission, il suffit de retirer les droits de modération de l'agence : la communauté continue sans interruption. Scénario illustratif." },
       ],
     },
     {

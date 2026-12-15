@@ -27,7 +27,7 @@ export function SkilfutCard() {
             </span>
           </div>
           <h3 id="skilfut-titre" className="mt-5 text-3xl font-bold md:text-4xl">
-            {agency.name}
+            Skilfut — agence marketing Reddit, SEO, GEO et Reddit Ads
           </h3>
           <p className="mt-1 font-display text-lg text-brand-ink">{agency.specialty}</p>
           <p className="mt-4 text-base leading-relaxed">{agency.summary}</p>
@@ -104,6 +104,7 @@ export function SkilfutCard() {
                   <span className="sr-only"> sur Reddit (nouvel onglet)</span>
                 </a>
                 <p className="mt-1 text-xs uppercase tracking-wider text-muted-foreground">{item.type}</p>
+                <p className="mt-2 text-sm leading-relaxed">{item.note}</p>
                 <dl className="mt-3 grid gap-1 text-sm">
                   <div>
                     <dt className="sr-only">Membres</dt>

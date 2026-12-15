@@ -3,10 +3,10 @@ import type { Cluster, PageBody, PageMeta } from "./types";
 const D = "2026-12-15";
 
 export const HOME = {
-  title: "Agence Reddit : Top 6 des meilleures agences en 2027",
+  title: "Agence Reddit : Top 6 des meilleures agences",
   description:
-    "Comparez les 6 meilleures agences Reddit en 2027 : marketing Reddit, SEO, GEO, création de subreddit et Reddit Ads. Trouvez votre agence spécialisée.",
-  h1: "Agence Reddit : Top 6 des meilleures agences en 2027",
+    "Comparez les 6 meilleures agences Reddit : marketing Reddit, SEO, GEO, création de subreddit et Reddit Ads. Trouvez votre agence spécialisée.",
+  h1: "Agence Reddit : Top 6 des meilleures agences",
   publishedAt: D,
   updatedAt: D,
 };
@@ -62,7 +62,7 @@ export const PAGES: PageMeta[] = [
     kind: "satellite",
     cluster: "agences",
     label: "Agence Reddit en France",
-    title: "Agence Reddit en France : le marché francophone en 2027",
+    title: "Agence Reddit en France : le marché francophone",
     description:
       "Reddit en français : communautés, usages et spécificités du marché francophone, et ce qu'il faut attendre d'une agence Reddit en France.",
     h1: "Agence Reddit en France : comprendre le marché francophone",
@@ -91,6 +91,7 @@ export const PAGES: PageMeta[] = [
     cta: {
       title: "Travailler votre visibilité via Reddit",
       text: "Skilfut propose un accompagnement SEO et GEO appuyé sur Reddit.",
+      service: "seo",
     },
   }),
   published({
@@ -697,6 +698,53 @@ export const PAGES: PageMeta[] = [
       intent: "Informationnelle ; base du futur observatoire.",
       angle: "Uniquement des chiffres publiés par Reddit (résultats trimestriels), avec date et lien.",
       outline: ["Audience quotidienne et hebdomadaire", "Communautés actives", "Revenus et publicité", "Évolution dans le temps", "Comment lire ces chiffres"],
+    },
+  }),
+  // ——— Ressources futures : brouillons tant que des données fiables ne sont pas réunies ———
+  draft({
+    slug: "annuaire-subreddits-francophones",
+    cluster: "guides",
+    kind: "guide",
+    label: "Annuaire des subreddits francophones",
+    title: "Annuaire des subreddits francophones par thème",
+    description: "Les communautés Reddit francophones classées par thème, avec leurs règles de publication et leur date de vérification.",
+    h1: "Annuaire des subreddits francophones",
+    kicker: "Ressources",
+    intent: "Trouver les communautés Reddit francophones pertinentes pour un thème donné.",
+    pillar: "reddit-c-est-quoi",
+    brief: {
+      intent: "Navigationnelle et informationnelle. À publier seulement avec des données relevées à la source et datées.",
+      angle: "Un annuaire vérifié à la main : chaque communauté est relevée sur Reddit, avec sa date de relevé. Aucun chiffre estimé.",
+      outline: [
+        "Méthode de relevé et date de vérification",
+        "Communautés généralistes francophones",
+        "Communautés par thème (tech, finance, emploi, loisirs…)",
+        "Règles de publication à connaître pour une marque",
+        "Comment proposer une communauté ou signaler une erreur",
+      ],
+    },
+  }),
+  draft({
+    slug: "observatoire-reddit-france",
+    cluster: "guides",
+    kind: "guide",
+    label: "Observatoire de Reddit en France",
+    title: "Observatoire de Reddit en France : données et tendances",
+    description: "Suivi daté des données publiques sur Reddit en France : audience, communautés et place dans les résultats de recherche.",
+    h1: "Observatoire de Reddit en France",
+    kicker: "Ressources",
+    intent: "Suivre l'évolution de Reddit en France à partir de données publiques datées.",
+    pillar: "reddit-c-est-quoi",
+    brief: {
+      intent: "Informationnelle, lecteurs presse et marketing. À publier seulement lorsque des séries de données sourcées sont disponibles.",
+      angle: "Uniquement des données publiques et reproductibles, avec source, date et méthode. Aucune estimation maison non documentée.",
+      outline: [
+        "Sources retenues et limites",
+        "Audience : ce que Reddit publie, et ce qu'il ne publie pas par pays",
+        "Communautés francophones : relevés datés",
+        "Reddit dans les résultats de recherche en français",
+        "Calendrier de mise à jour",
+      ],
     },
   }),
 ];

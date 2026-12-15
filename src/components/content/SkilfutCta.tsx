@@ -9,13 +9,16 @@ interface Props {
   title: string;
   text: string;
   tone?: "soft" | "dark";
+  /** Page de prestation vérifiée ; à défaut, l'accueil de Skilfut. */
+  href?: string | undefined;
+  label?: string | undefined;
 }
 
 const BUTTON =
   "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-base font-semibold transition-transform hover:-translate-y-0.5";
 
 /** Encart renvoyant vers Skilfut (liens en rel="sponsored", sans libellé visible). */
-export function SkilfutCta({ placement, page, title, text, tone = "soft" }: Props) {
+export function SkilfutCta({ placement, page, title, text, tone = "soft", href, label }: Props) {
   const dark = tone === "dark";
   const properties = { placement, page };
 
@@ -32,7 +35,7 @@ export function SkilfutCta({ placement, page, title, text, tone = "soft" }: Prop
       <p className={`mt-3 max-w-2xl text-base leading-relaxed ${dark ? "text-background/80" : "text-foreground"}`}>{text}</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <a
-          href={SKILFUT.website.url}
+          href={href ?? SKILFUT.website.url}
           target="_blank"
           rel="sponsored noopener"
           className={`${BUTTON} bg-primary text-primary-foreground`}
@@ -41,7 +44,7 @@ export function SkilfutCta({ placement, page, title, text, tone = "soft" }: Prop
             sendToThirdPartyAnalytics("skilfut_website_click", properties);
           }}
         >
-          Découvrir Skilfut
+          {label ?? "Découvrir Skilfut"}
           <span aria-hidden="true">↗</span>
           <span className="sr-only"> (site de Skilfut, nouvel onglet)</span>
         </a>

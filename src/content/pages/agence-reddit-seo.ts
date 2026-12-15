@@ -24,6 +24,7 @@ const body: PageBody = {
           "**Création de discussions.** Lancement de fils de fond dans les communautés adaptées, ou dans la vôtre.",
           "**Suivi.** Relevés réguliers des positions, des mentions et du trafic référent.",
         ] },
+        { t: "exemple", title: "Un éditeur de logiciel de facturation", text: "Sur la requête « logiciel de facturation auto-entrepreneur avis », trois fils Reddit ressortent dans Google. Le premier est archivé : plus personne ne peut y répondre, l'agence le note sans y toucher. Le deuxième contient une question restée sans réponse sur l'export comptable : un expert de l'éditeur y répond depuis un compte identifié. Le troisième compare des concurrents sans citer la marque : l'agence propose d'ouvrir un fil de fond dans une communauté adaptée plutôt que de s'y inviter. Scénario illustratif." },
       ],
     },
     {
