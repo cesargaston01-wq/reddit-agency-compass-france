@@ -8,6 +8,8 @@
 @import "tailwindcss" source(none);
 @source "../src";
 @import "tw-animate-css";
+@import "@fontsource-variable/inter/wght.css";
+@import "@fontsource-variable/space-grotesk/wght.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -30,6 +32,11 @@
  */
 
 @theme inline {
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --shadow-card: var(--shadow-card);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -73,75 +80,45 @@
 }
 
 :root {
-  --radius: 0.625rem;
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.129 0.042 264.695);
+  --radius: 0.875rem;
+  /* Palette : orange #FF4500, fond #FAFAF8, noir #141414, orange pâle #FFF0E8 */
+  --background: oklch(0.9845 0.0026 106.45);
+  --foreground: oklch(0.1913 0 89.88);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.129 0.042 264.695);
+  --card-foreground: oklch(0.1913 0 89.88);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.129 0.042 264.695);
-  --primary: oklch(0.208 0.042 265.755);
-  --primary-foreground: oklch(0.984 0.003 247.858);
-  --secondary: oklch(0.968 0.007 247.896);
-  --secondary-foreground: oklch(0.208 0.042 265.755);
-  --muted: oklch(0.968 0.007 247.896);
-  --muted-foreground: oklch(0.554 0.046 257.417);
-  --accent: oklch(0.968 0.007 247.896);
-  --accent-foreground: oklch(0.208 0.042 265.755);
+  --popover-foreground: oklch(0.1913 0 89.88);
+  --primary: oklch(0.6602 0.2294 35.4);
+  /* Texte noir sur orange : 5,35:1 (le blanc sur orange échoue en AA). */
+  --primary-foreground: oklch(0.1913 0 89.88);
+  --secondary: oklch(0.9523 0.007 88.64);
+  --secondary-foreground: oklch(0.1913 0 89.88);
+  --muted: oklch(0.9523 0.007 88.64);
+  --muted-foreground: oklch(0.4678 0.0083 88.7);
+  --accent: oklch(0.9648 0.0195 50.16);
+  --accent-foreground: oklch(0.1913 0 89.88);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(0.929 0.013 255.508);
-  --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
-  --chart-1: oklch(0.646 0.222 41.116);
+  --border: oklch(0.9218 0.0083 91.49);
+  --input: oklch(0.9218 0.0083 91.49);
+  --ring: oklch(0.6602 0.2294 35.4);
+  /* Orange foncé lisible pour le texte et les liens (5,7:1 sur le fond). */
+  --brand-ink: oklch(0.5213 0.1782 36.07);
+  --brand-soft: oklch(0.9126 0.049 46.85);
+  --shadow-card: 0 1px 0 0 oklch(0.1913 0 89.88 / 0.04), 0 12px 32px -18px oklch(0.1913 0 89.88 / 0.18);
+  --chart-1: oklch(0.6602 0.2294 35.4);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
   --chart-4: oklch(0.828 0.189 84.429);
   --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.984 0.003 247.858);
-  --sidebar-foreground: oklch(0.129 0.042 264.695);
-  --sidebar-primary: oklch(0.208 0.042 265.755);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.968 0.007 247.896);
-  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
-  --sidebar-border: oklch(0.929 0.013 255.508);
-  --sidebar-ring: oklch(0.704 0.04 256.788);
-}
-
-.dark {
-  color-scheme: dark;
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+  --sidebar: oklch(0.9845 0.0026 106.45);
+  --sidebar-foreground: oklch(0.1913 0 89.88);
+  --sidebar-primary: oklch(0.6602 0.2294 35.4);
+  --sidebar-primary-foreground: oklch(0.1913 0 89.88);
+  --sidebar-accent: oklch(0.9648 0.0195 50.16);
+  --sidebar-accent-foreground: oklch(0.1913 0 89.88);
+  --sidebar-border: oklch(0.9218 0.0083 91.49);
+  --sidebar-ring: oklch(0.6602 0.2294 35.4);
 }
 
 @layer base {
@@ -149,8 +126,142 @@
     border-color: var(--color-border);
   }
 
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    -webkit-text-size-adjust: 100%;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "cv11", "ss01";
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@utility container-page {
+  width: 100%;
+  max-width: 76rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (min-width: 48rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility kicker {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-brand-ink);
+}
+
+@utility link-ink {
+  color: var(--color-brand-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+/* Tableaux : en dessous de 48rem, chaque ligne devient une carte lisible sans défilement horizontal. */
+@layer components {
+  .table-stack {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9375rem;
+  }
+  .table-stack caption {
+    text-align: left;
+    padding-bottom: 0.75rem;
+    color: var(--color-muted-foreground);
+    font-size: 0.875rem;
+  }
+  .table-stack th,
+  .table-stack td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.875rem 1rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .table-stack thead th {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted-foreground);
+    border-bottom: 2px solid var(--color-foreground);
+    white-space: nowrap;
+  }
+  .table-stack tbody th {
+    font-family: var(--font-display);
+    font-weight: 600;
+  }
+  @media (max-width: 47.99rem) {
+    .table-stack thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .table-stack tbody,
+    .table-stack tr,
+    .table-stack th,
+    .table-stack td {
+      display: block;
+    }
+    .table-stack tr {
+      padding: 1rem 0;
+      border-bottom: 2px solid var(--color-foreground);
+    }
+    .table-stack th,
+    .table-stack td {
+      border: 0;
+      padding: 0.25rem 0;
+    }
+    .table-stack tbody th {
+      font-size: 1.125rem;
+      padding-bottom: 0.5rem;
+    }
+    .table-stack td[data-label]::before {
+      content: attr(data-label) " : ";
+      font-weight: 600;
+      color: var(--color-muted-foreground);
+    }
   }
 }
