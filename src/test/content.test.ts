@@ -44,8 +44,8 @@ describe("classement", () => {
     expect(AGENCIES.map((agency) => agency.rank)).toEqual([1, 2, 3, 4, 5, 6]);
   });
 
-  it("ne déclare un placement sponsorisé que pour Skilfut", () => {
-    expect(AGENCIES.filter((agency) => agency.relation === "sponsorise").map((agency) => agency.name)).toEqual(["Skilfut"]);
+  it("n'identifie que Skilfut comme participant à l'édition du média", () => {
+    expect(AGENCIES.filter((agency) => agency.relation === "edition").map((agency) => agency.name)).toEqual(["Skilfut"]);
     expect(SKILFUT.website.url).toBe("https://skilfut.com/");
   });
 

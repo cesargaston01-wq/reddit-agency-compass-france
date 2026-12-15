@@ -50,7 +50,7 @@ const body: PageBody = {
           "Préparez des contenus de départ, puis invitez vos clients.",
         ] },
         { t: "p", text: "Les étapes techniques sont détaillées dans [Créer un subreddit](/creation-subreddit/)." },
-        { t: "exemple", title: "r/Superprof_", text: "Parmi les cas communiqués par Skilfut, partenaire de ce média, figure r/Superprof_, une communauté brandée de plus de 1 000 membres, avec 7 000 impressions par semaine selon l'agence. Ces chiffres sont déclaratifs et n'ont pas été audités par la rédaction." },
+        { t: "exemple", title: "r/Superprof_", text: "Parmi les cas communiqués par Skilfut figure r/Superprof_, une communauté brandée de plus de 1 000 membres, avec 7 000 impressions par semaine selon l'agence. Ces chiffres sont déclaratifs et n'ont pas été audités par la rédaction." },
       ],
     },
     {

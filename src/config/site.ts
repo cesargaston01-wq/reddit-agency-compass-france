@@ -11,7 +11,7 @@ export const SITE = {
   locale: "fr_FR",
   tagline: "Le média francophone du marketing sur Reddit",
   description:
-    "Comparatifs d'agences et guides en français sur le marketing Reddit, le SEO, le GEO, la création de subreddit et Reddit Ads. La première position de Skilfut est un placement sponsorisé.",
+    "Comparatifs d'agences et guides en français sur le marketing Reddit, le SEO, le GEO, la création de subreddit et Reddit Ads. Média édité avec Skilfut.",
   editorialSignature: "Rédaction Agence Reddit",
   /** Date de la dernière vérification éditoriale globale (offres et URLs des agences). */
   lastVerified: "2026-12-15",

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { SponsoredNotice } from "@/components/content/SponsoredNotice";
+import { EditorialNotice } from "@/components/content/EditorialNotice";
 import { FaqList } from "@/components/content/FaqList";
 import { SkilfutCta } from "@/components/content/SkilfutCta";
 import { AgencyComparison } from "@/components/home/AgencyComparison";
@@ -108,7 +108,7 @@ function Index() {
           <h2 id="classement-titre" className={H2}>
             Le Top 6 des agences Reddit
           </h2>
-          <SponsoredNotice />
+          <EditorialNotice />
         </div>
 
         <div className="mt-8">

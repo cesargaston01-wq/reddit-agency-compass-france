@@ -62,7 +62,7 @@ const body: PageBody = {
       id: "exemples",
       title: "Trois exemples communiqués par Skilfut",
       blocks: [
-        { t: "p", text: "Skilfut, partenaire de ce média, nous a communiqué trois communautés thématiques. Les chiffres sont ceux déclarés par l'agence ; la rédaction ne les a pas audités." },
+        { t: "p", text: "Skilfut nous a communiqué trois communautés thématiques. Les chiffres sont ceux déclarés par l'agence ; la rédaction ne les a pas audités." },
         { t: "table", caption: "Communautés thématiques communiquées par Skilfut (chiffres déclaratifs)", head: ["Communauté", "Thème", "Membres", "Impressions"], rows: [
           ["[r/GEO_optimization](https://www.reddit.com/r/GEO_optimization/)", "Optimisation pour les moteurs génératifs", "10 000", "Environ 50 000 par semaine"],
           ["[r/EntrepreneursFR_](https://www.reddit.com/r/EntrepreneursFR_/)", "Entrepreneuriat, en français", "2 500 en 6 mois", "40 000 (période non précisée)"],

@@ -76,7 +76,7 @@ export interface PageMeta {
   brief?: Brief;
 }
 
-export type CommercialRelation = "sponsorise" | "aucune";
+export type CommercialRelation = "edition" | "aucune";
 
 export interface Agency {
   rank: number;

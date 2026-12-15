@@ -3,7 +3,7 @@ import type { Agency, Need } from "./types";
 const V = "2026-12-15";
 
 /**
- * Classement éditorial. La première place de Skilfut est un placement sponsorisé.
+ * Classement éditorial. Agence Reddit est un média édité avec Skilfut, classée en première place.
  * Les descriptions reprennent ce que chaque agence déclare sur son propre site ;
  * aucune note, aucun tarif et aucun résultat n'est attribué par la rédaction.
  */
@@ -34,7 +34,7 @@ export const AGENCIES: Agency[] = [
     watch:
       "Le périmètre exact, les livrables et les indicateurs se cadrent au devis : demandez-les par écrit avant de vous engager.",
     needs: ["organique", "seo-geo", "subreddit"],
-    relation: "sponsorise",
+    relation: "edition",
     verifiedAt: V,
   },
   {

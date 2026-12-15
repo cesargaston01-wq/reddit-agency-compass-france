@@ -10,17 +10,17 @@ interface Props {
   children: ReactNode;
 }
 
-/** Lien vers le site officiel d'une agence. Le placement sponsorisé est marqué rel="sponsored". */
+/** Lien vers le site officiel d'une agence. Les liens Skilfut portent rel="sponsored". */
 export function AgencyLink({ agency, placement, className, children }: Props) {
-  const sponsored = agency.relation === "sponsorise";
+  const skilfut = agency.relation === "edition";
   return (
     <a
       href={agency.url}
       target="_blank"
-      rel={sponsored ? "sponsored noopener" : "noopener noreferrer"}
+      rel={skilfut ? "sponsored noopener" : "noopener noreferrer"}
       className={className}
       onClick={() => {
-        if (sponsored) {
+        if (skilfut) {
           const properties = { placement, page: "accueil" };
           window.__lovableEvents?.track?.("project.skilfut_website_click", properties);
           sendToThirdPartyAnalytics("skilfut_website_click", properties);
@@ -34,8 +34,7 @@ export function AgencyLink({ agency, placement, className, children }: Props) {
       {children}
       <span className="sr-only">
         {" "}
-        — site officiel de {agency.name}
-        {sponsored ? ", lien sponsorisé" : ""} (nouvel onglet)
+        — site officiel de {agency.name} (nouvel onglet)
       </span>
     </a>
   );

@@ -58,11 +58,6 @@ export function AgencyComparison() {
                 <th scope="row">
                   <span className="mr-2 text-brand-ink">{agency.rank}.</span>
                   {agency.name}
-                  {agency.relation === "sponsorise" ? (
-                    <span className="ml-2 inline-block rounded-full bg-accent px-2 py-0.5 align-middle font-sans text-xs font-medium">
-                      Placement sponsorisé
-                    </span>
-                  ) : null}
                 </th>
                 <td data-label="Spécialité">{agency.specialty}</td>
                 <td data-label="Marché">{agency.market}</td>

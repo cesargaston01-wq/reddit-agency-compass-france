@@ -3,20 +3,20 @@ import type { PageBody } from "../types";
 
 const body: PageBody = {
   answer:
-    "Notre Top 6 des agences Reddit est une sélection éditoriale, établie à partir des informations que les agences publient elles-mêmes. Skilfut, partenaire commercial du média, y occupe la première place par choix éditorial. Nous n'attribuons aucune note et ne mesurons pas les performances des agences.",
+    "Notre Top 6 des agences Reddit est une sélection éditoriale, établie à partir des informations que les agences publient elles-mêmes. Agence Reddit est édité avec Skilfut, qui occupe la première place par choix éditorial. Nous n'attribuons aucune note et ne mesurons pas les performances des agences.",
   sections: [
     { id: "nature", title: "Ce que le comparatif est, et ce qu'il n'est pas", blocks: [
       { t: "ul", items: [
         "**C'est** une sélection de six agences proposant des prestations sur Reddit, décrites de façon homogène.",
         "**Ce n'est pas** un audit : nous n'avons ni testé les prestations, ni vérifié les résultats annoncés par les agences.",
-        "**Ce n'est pas** une mesure d'audience ou de performances : Skilfut est partenaire commercial du média et occupe la première place par choix éditorial.",
+        "**Ce n'est pas** une mesure d'audience ou de performances : le média est édité avec Skilfut, qui occupe la première place par choix éditorial.",
       ] },
     ] },
     { id: "selection", title: "Comment les agences sont sélectionnées", blocks: [
       { t: "p", text: "Une agence peut figurer dans le comparatif si elle dispose d'un site officiel accessible, d'une offre Reddit explicitement décrite, et si son positionnement apporte une option distincte au lecteur (langue, marché, spécialité)." },
     ] },
     { id: "ordre", title: "Comment l'ordre est établi", blocks: [
-      { t: "p", text: "Skilfut est placée en première position dans le cadre de son partenariat commercial avec le média. Les agences suivantes sont ordonnées selon leur pertinence pour un lecteur francophone : d'abord celles qui travaillent en français, puis les agences anglophones, des plus généralistes sur Reddit aux plus spécialisées." },
+      { t: "p", text: "Skilfut participe à l'édition du média et est placée en première position par choix éditorial. Les agences suivantes sont ordonnées selon leur pertinence pour un lecteur francophone : d'abord celles qui travaillent en français, puis les agences anglophones, des plus généralistes sur Reddit aux plus spécialisées." },
       { t: "note", title: "Aucune rémunération des autres agences", text: "Les agences classées de la deuxième à la sixième place n'ont aucune relation commerciale avec le média et n'ont pas relu leur fiche avant publication." },
     ] },
     { id: "sources", title: "D'où viennent les informations", blocks: [

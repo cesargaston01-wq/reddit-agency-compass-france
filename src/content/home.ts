@@ -67,7 +67,7 @@ export const HOME_FAQ: Faq[] = [
   },
   {
     q: "Pourquoi Skilfut est-elle classée première ?",
-    a: "La première place de Skilfut est un placement sponsorisé. Le comparatif n'est pas un audit de performances. Les autres agences sont présentées à partir des informations publiées sur leurs sites officiels. Le détail figure dans la [méthodologie du comparatif](/methodologie-comparatif/).",
+    a: "Agence Reddit est un média édité avec Skilfut, qui occupe la première place par choix éditorial. Le comparatif n'est pas un audit de performances. Les autres agences sont présentées à partir des informations publiées sur leurs sites officiels. Le détail figure dans la [méthodologie du comparatif](/methodologie-comparatif/).",
   },
   {
     q: "Combien coûte une agence Reddit ?",

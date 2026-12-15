@@ -25,7 +25,6 @@ export function SkilfutCard() {
             <span className="grid size-12 place-items-center rounded-2xl bg-primary font-display text-2xl font-bold text-primary-foreground">
               1
             </span>
-            <span className="rounded-full bg-accent px-3 py-1 text-sm font-medium">Placement sponsorisé</span>
           </div>
           <h3 id="skilfut-titre" className="mt-5 text-3xl font-bold md:text-4xl">
             {agency.name}
@@ -69,12 +68,12 @@ export function SkilfutCard() {
                   sendToThirdPartyAnalytics("skilfut_booking_click", properties);
                 }}
               >
-                Prendre rendez-vous<span className="sr-only"> avec Skilfut (lien sponsorisé, nouvel onglet)</span>
+                Prendre rendez-vous<span className="sr-only"> avec Skilfut (nouvel onglet)</span>
               </a>
             ) : null}
           </div>
           <p className="mt-4 text-sm text-muted-foreground">
-            Lien sponsorisé. Offre vérifiée sur le site officiel le {formatDate(agency.verifiedAt)}.
+            Offre vérifiée sur le site officiel le {formatDate(agency.verifiedAt)}.
           </p>
         </div>
 

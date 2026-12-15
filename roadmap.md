@@ -8,7 +8,6 @@
 - Validation explicite avant publication et connexion du domaine agencereddit.com.
 
 ## À faire ensuite
-- Trancher le classement : conserver Skilfut n°1 avec une transparence commerciale minimale, ou retirer Skilfut du comparatif et supprimer ses mises en avant.
 - Rédiger les brouillons (voir /brouillons/) puis passer leur statut à « publie ».
 - Déplacer le contenu vers une base de données si le nombre de pages grandit nettement.
 - Ressources futures : annuaire de subreddits, observatoire, calculateur Reddit Ads, glossaire.

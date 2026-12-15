@@ -37,11 +37,11 @@ export function SiteFooter({ onOpenCookieSettings }: { onOpenCookieSettings: () 
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">{SITE.tagline}.</p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
+            Agence Reddit est un média édité avec{" "}
             <a href={SKILFUT.website.url} rel="sponsored noopener" target="_blank" className="link-ink">
               Skilfut
-            </a>{" "}
-            bénéficie d'un placement sponsorisé sur ce média. Nos comparatifs sont des sélections éditoriales, pas
-            des audits de performances.
+            </a>
+            . Nos comparatifs sont des sélections éditoriales, pas des audits de performances.
           </p>
         </div>
         {COLUMNS.map((col) => (

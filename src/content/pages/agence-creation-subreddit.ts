@@ -59,7 +59,7 @@ const body: PageBody = {
       id: "exemples",
       title: "Exemples de communautés communiquées par Skilfut",
       blocks: [
-        { t: "p", text: "Skilfut, partenaire commercial de ce média, nous a communiqué quatre communautés. Les chiffres sont déclarés par l'agence et n'ont pas été audités par la rédaction." },
+        { t: "p", text: "Skilfut nous a communiqué quatre communautés. Les chiffres sont déclarés par l'agence et n'ont pas été audités par la rédaction." },
         { t: "table", caption: "Communautés communiquées par Skilfut (chiffres déclaratifs)", head: ["Communauté", "Type", "Membres", "Impressions"], rows: [
           ["[r/GEO_optimization](https://www.reddit.com/r/GEO_optimization/)", "Thématique", "10 000", "Environ 50 000 par semaine"],
           ["[r/EntrepreneursFR_](https://www.reddit.com/r/EntrepreneursFR_/)", "Thématique", "2 500 en 6 mois", "40 000 (période non précisée)"],

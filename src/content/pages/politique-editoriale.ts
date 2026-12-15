@@ -3,7 +3,7 @@ import type { PageBody } from "../types";
 
 const body: PageBody = {
   answer:
-    "Nos contenus s'appuient sur des sources primaires datées, signalent toute relation commerciale et n'inventent ni chiffre, ni témoignage, ni garantie. Les liens vers notre partenaire Skilfut sont identifiés comme promotionnels.",
+    "Nos contenus s'appuient sur des sources primaires datées et n'inventent ni chiffre, ni témoignage, ni garantie. Le rôle de Skilfut dans l'édition du média et les contenus promotionnels sont clairement signalés.",
   sections: [
     { id: "sources", title: "Sources et vérification", blocks: [
       { t: "ul", items: [
@@ -13,9 +13,9 @@ const body: PageBody = {
         "Les exemples fictifs sont signalés comme des scénarios illustratifs.",
       ] },
     ] },
-    { id: "partenariat", title: "Partenariat commercial et liens sponsorisés", blocks: [
-      { t: "p", text: "Skilfut est partenaire commercial d'Agence Reddit. Les encarts renvoyant vers Skilfut portent la mention « Contenu promotionnel » et leurs liens l'attribut rel=\"sponsored\". Ce partenariat est signalé à proximité immédiate du classement." },
-      { t: "p", text: "Nous ne vendons pas de liens et ne publions pas d'articles sponsorisés non signalés." },
+    { id: "edition", title: "Édition du média et contenus promotionnels", blocks: [
+      { t: "p", text: "Agence Reddit est un média édité avec Skilfut. Cette information est placée à proximité immédiate du classement. Les encarts renvoyant vers Skilfut portent la mention « Contenu promotionnel »." },
+      { t: "p", text: "Nous ne publions pas d'articles promotionnels non signalés." },
     ] },
     { id: "interdits", title: "Ce que nous ne publions pas", blocks: [
       { t: "ul", items: [
