@@ -6,7 +6,6 @@ import type { PageBody, PageMeta } from "@/content/types";
 import { formatDate } from "@/lib/dates";
 import type { Crumb } from "@/lib/seo";
 
-import { EditorialNotice } from "./EditorialNotice";
 import { Blocks } from "./Blocks";
 import { Breadcrumbs } from "./Breadcrumbs";
 import { FaqList } from "./FaqList";
@@ -53,12 +52,6 @@ export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: Pa
               <RichText text={body.answer} />
             </p>
           </div>
-
-          {page.cluster === "agences" ? (
-            <div className="mt-6">
-              <EditorialNotice compact />
-            </div>
-          ) : null}
 
           <nav aria-label="Sommaire" className="mt-8 rounded-2xl bg-secondary p-5 lg:hidden">
             <h2 className="font-display text-base font-semibold">Sommaire</h2>

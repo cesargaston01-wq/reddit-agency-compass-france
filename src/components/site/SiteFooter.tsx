@@ -36,9 +36,6 @@ export function SiteFooter({ onOpenCookieSettings }: { onOpenCookieSettings: () 
         <div>
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">{SITE.tagline}.</p>
-          <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Nos comparatifs sont des sélections éditoriales, pas des audits de performances.
-          </p>
         </div>
         {COLUMNS.map((col) => (
           <nav key={col.title} aria-label={col.title}>

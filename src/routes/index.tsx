@@ -1,6 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { EditorialNotice } from "@/components/content/EditorialNotice";
 import { FaqList } from "@/components/content/FaqList";
 import { SkilfutCta } from "@/components/content/SkilfutCta";
 import { AgencyComparison } from "@/components/home/AgencyComparison";
@@ -104,12 +103,9 @@ function Index() {
 
       {/* Classement */}
       <section id="classement" aria-labelledby="classement-titre" className="container-page py-12 md:py-16">
-        <div className="grid gap-5 lg:grid-cols-2 lg:items-end">
-          <h2 id="classement-titre" className={H2}>
-            Le Top 6 des agences Reddit
-          </h2>
-          <EditorialNotice />
-        </div>
+        <h2 id="classement-titre" className={H2}>
+          Le Top 6 des agences Reddit
+        </h2>
 
         <div className="mt-8">
           <SkilfutCard />
