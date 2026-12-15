@@ -27,3 +27,29 @@ npm run dev
 - TypeScript
 - React
 - Tailwind CSS
+
+## Déployer sur Vercel
+
+Le projet se construit pour Vercel dès que la plateforme y pose sa variable `VERCEL` (cible
+`nitro: { preset: "vercel" }` dans `vite.config.ts`). Dans l'aperçu Lovable, la cible reste
+celle de Lovable : rien ne change.
+
+1. **Synchroniser avec GitHub** — dans Lovable : *More → Developer → Git → GitHub → Connect*.
+   Lovable crée un dépôt GitHub privé et synchronise la branche par défaut (`main`).
+2. **Importer sur Vercel** — *Add New → Project* → sélectionner le dépôt GitHub créé.
+3. **Réglages de build**
+   - Framework preset : **Nitro**
+   - Build command : `npm run build`
+   - Output directory : laisser vide
+   - Node.js : 22
+4. **Déployer**.
+
+### À savoir
+
+- Seule l'adresse `https://agencereddit.com` est indexable : toute autre adresse, y compris
+  `*.vercel.app`, est servie avec `X-Robots-Tag: noindex, nofollow`. Un déploiement Vercel fait
+  donc office de préproduction tant que le domaine n'est pas connecté.
+- Aucune variable d'environnement n'est nécessaire aujourd'hui. `VITE_GA4_MEASUREMENT_ID` est
+  optionnel (mesure d'audience tierce).
+- Les mentions légales et la politique de confidentialité restent incomplètes (identité de
+  l'éditeur à fournir) et ne doivent pas être indexées.

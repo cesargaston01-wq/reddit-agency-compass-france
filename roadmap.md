@@ -10,6 +10,7 @@
 - Validation explicite avant publication et connexion du domaine agencereddit.com.
 
 ## À faire ensuite
+- Déployer sur Vercel : activer la synchro GitHub dans Lovable (More → Developer → Git → GitHub), puis importer le dépôt sur Vercel (étapes dans le README). L'adresse `*.vercel.app` reste non indexable.
 - Rédiger les brouillons (voir /brouillons/) puis passer leur statut à « publie ».
 - Déplacer le contenu vers une base de données si le nombre de pages grandit nettement.
 - Ressources futures : annuaire de subreddits et observatoire (fiches de cadrage en brouillon, à publier seulement avec des données relevées et datées), calculateur Reddit Ads, glossaire.

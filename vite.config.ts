@@ -9,10 +9,15 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// Sur Vercel (variable VERCEL posée par leur plateforme au moment du build), on cible Vercel.
+// Ailleurs — aperçu Lovable, build public — la clé est omise et la cible reste celle de Lovable.
+const onVercel = process.env["VERCEL"] === "1";
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  ...(onVercel ? { nitro: { preset: "vercel" } } : {}),
 });
