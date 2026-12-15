@@ -60,7 +60,7 @@ const body: PageBody = {
       blocks: [
         { t: "p", text: "Dans notre [comparatif](/), trois agences travaillent en français : Skilfut, Redd Agency et Netcord. Les trois autres agences comparées sont anglophones et visent surtout l'Amérique du Nord et l'international." },
         { t: "table", caption: "Agences francophones du comparatif, d'après leurs sites officiels", head: ["Agence", "Positionnement déclaré"], rows: [
-          ["Skilfut", "Agence Reddit : stratégie, animation communautaire, e-réputation, création de subreddit"],
+          ["Skilfut", "Agence Reddit : stratégie, animation communautaire, e-réputation, création de subreddit, Reddit Ads"],
           ["Redd Agency", "Agence Reddit et GEO : contenu organique, gestion de subreddits"],
           ["Netcord", "Agence de communautés : présence organique et GEO, Reddit Ads, subreddit de marque"],
         ] },

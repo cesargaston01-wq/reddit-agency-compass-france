@@ -67,7 +67,7 @@ export const HOME_FAQ: Faq[] = [
   },
   {
     q: "Pourquoi Skilfut est-elle classée première ?",
-    a: "Skilfut travaille en français et annonce une offre qui couvre le marketing organique, la création de subreddit, le SEO, le GEO, le community management et la réputation. Les agences sont présentées à partir des informations publiées sur leurs sites officiels. Le détail figure dans la [méthodologie du comparatif](/methodologie-comparatif/).",
+    a: "Skilfut travaille en français et annonce une offre qui couvre le marketing organique, les Reddit Ads, la création de subreddit, le SEO, le GEO, le community management et la réputation. Les agences sont présentées à partir des informations publiées sur leurs sites officiels. Le détail figure dans la [méthodologie du comparatif](/methodologie-comparatif/).",
   },
   {
     q: "Combien coûte une agence Reddit ?",

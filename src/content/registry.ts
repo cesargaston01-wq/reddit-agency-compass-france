@@ -54,7 +54,7 @@ export const PAGES: PageMeta[] = [
     related: ["marketing-reddit", "agence-reddit-france", "agence-reddit-seo", "agence-reddit-ads"],
     cta: {
       title: "Parler de votre projet à Skilfut",
-      text: "Skilfut accompagne les marques francophones sur le marketing Reddit : stratégie, animation et communautés.",
+      text: "Skilfut accompagne les marques francophones sur le marketing Reddit : stratégie, animation, communautés et campagnes Reddit Ads.",
     },
   }),
   published({
@@ -107,8 +107,8 @@ export const PAGES: PageMeta[] = [
     pillar: "reddit-ads",
     related: ["reddit-ads", "agence-marketing-reddit", "marketing-reddit"],
     cta: {
-      title: "Compléter la publicité par l'organique",
-      text: "Skilfut travaille la présence organique et les communautés, en complément de vos campagnes.",
+      title: "Confier vos campagnes Reddit Ads à Skilfut",
+      text: "Skilfut pilote vos campagnes Reddit Ads et la présence organique qui les crédibilise.",
     },
   }),
   published({
@@ -273,8 +273,8 @@ export const PAGES: PageMeta[] = [
     intent: "Comprendre le fonctionnement de la publicité sur Reddit avant de lancer une campagne.",
     related: ["agence-reddit-ads", "marketing-reddit", "reddit-c-est-quoi"],
     cta: {
-      title: "Associer publicité et présence organique",
-      text: "Skilfut travaille la présence organique qui crédibilise vos campagnes Reddit Ads.",
+      title: "Confier vos campagnes Reddit Ads à Skilfut",
+      text: "Skilfut pilote vos campagnes Reddit Ads et la présence organique qui les crédibilise.",
     },
   }),
 

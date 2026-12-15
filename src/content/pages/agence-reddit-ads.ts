@@ -64,14 +64,15 @@ const body: PageBody = {
       id: "acteurs",
       title: "Quelles agences du comparatif gèrent Reddit Ads ?",
       blocks: [
-        { t: "p", text: "D'après leurs sites officiels, quatre agences de notre [comparatif](/) proposent la gestion de campagnes Reddit Ads." },
+        { t: "p", text: "D'après leurs sites officiels, les six agences de notre [comparatif](/) proposent la gestion de campagnes Reddit Ads." },
         { t: "table", caption: "Agences du comparatif proposant Reddit Ads (informations déclarées)", head: ["Agence", "Positionnement publicitaire", "Langue"], rows: [
+          ["Skilfut", "Reddit Ads pilotés avec la présence organique et les communautés", "Français"],
           ["Netcord", "Reddit Ads parmi trois leviers, avec l'organique et le subreddit de marque", "Français"],
           ["Foundation Marketing", "Paid media associé à l'organique, pour le B2B et le SaaS", "Anglais"],
           ["RECHO", "Gestion de campagnes : stratégie, créations, mesure", "Anglais"],
           ["InterTeam Marketing", "Reddit Ads pour le B2B SaaS, avec reciblage et suivi jusqu'au CRM", "Anglais"],
         ] },
-        { t: "p", text: "Skilfut se concentre sur la présence organique et les communautés, qui complètent la publicité." },
+        { t: "p", text: "Skilfut pilote les campagnes Reddit Ads et la présence organique qui les crédibilise, dans un accompagnement mené en français." },
       ],
     },
   ],
@@ -81,7 +82,7 @@ const body: PageBody = {
     { q: "Qui possède le compte publicitaire ?", a: "Il doit être créé à votre nom, l'agence y accédant en tant qu'invitée. Vous conservez ainsi l'historique en cas de changement de prestataire." },
     { q: "La publicité suffit-elle sans présence organique ?", a: "Elle peut fonctionner seule, mais un profil de marque actif renforce la crédibilité des annonces. Voir [Marketing Reddit](/marketing-reddit/)." },
   ],
-  sources: [S.adsGetStarted, S.adsBudgets, S.adsObjectives, S.netcord, S.foundation, S.rechoAds, S.interteam],
+  sources: [S.adsGetStarted, S.adsBudgets, S.adsObjectives, S.skilfut, S.netcord, S.foundation, S.rechoAds, S.interteam],
 };
 
 export default body;

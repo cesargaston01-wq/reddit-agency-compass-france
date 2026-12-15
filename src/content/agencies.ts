@@ -14,13 +14,14 @@ export const AGENCIES: Agency[] = [
     name: "Skilfut",
     url: "https://skilfut.com/",
     offerUrl: "https://skilfut.com/",
-    specialty: "Marketing Reddit, acquisition organique et création de subreddit",
+    specialty: "Marketing Reddit, Reddit Ads, acquisition organique et création de subreddit",
     market: "Francophone",
-    support: "Stratégie, animation, communautés, marque blanche",
+    support: "Stratégie, animation, communautés, publicité, marque blanche",
     summary:
-      "Skilfut se présente comme une agence Reddit francophone : audit et stratégie, contenus et animation communautaire, e-réputation et pilotage mensuel. L'agence accompagne aussi la création et la croissance de subreddits, brandés ou thématiques, et travaille la visibilité des marques dans Google et dans les réponses des IA.",
+      "Skilfut se présente comme une agence Reddit francophone : audit et stratégie, contenus et animation communautaire, e-réputation et pilotage mensuel. L'agence accompagne aussi la création et la croissance de subreddits, brandés ou thématiques, la gestion de campagnes Reddit Ads, et travaille la visibilité des marques dans Google et dans les réponses des IA.",
     services: [
       "Marketing Reddit",
+      "Reddit Ads",
       "Acquisition organique",
       "Création de subreddit",
       "SEO Reddit",
@@ -33,7 +34,7 @@ export const AGENCIES: Agency[] = [
       "Les marques et agences francophones qui veulent un interlocuteur unique pour la présence organique et la création de communautés.",
     watch:
       "Le périmètre exact, les livrables et les indicateurs se cadrent au devis : demandez-les par écrit avant de vous engager.",
-    needs: ["organique", "seo-geo", "subreddit"],
+    needs: ["organique", "seo-geo", "subreddit", "ads"],
     relation: "edition",
     verifiedAt: V,
   },
