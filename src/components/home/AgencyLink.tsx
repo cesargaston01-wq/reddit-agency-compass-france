@@ -10,25 +10,20 @@ interface Props {
   children: ReactNode;
 }
 
-/** Lien vers le site officiel d'une agence. Les liens Skilfut portent rel="sponsored". */
+/** Seul Skilfut peut être lié ; les autres agences restent citées en texte. */
 export function AgencyLink({ agency, placement, className, children }: Props) {
-  const skilfut = agency.relation === "edition";
+  if (agency.relation !== "edition") return <span className={className}>{children}</span>;
+
   return (
     <a
       href={agency.url}
       target="_blank"
-      rel={skilfut ? "sponsored noopener" : "noopener noreferrer"}
+      rel="sponsored noopener"
       className={className}
       onClick={() => {
-        if (skilfut) {
-          const properties = { placement, page: "accueil" };
-          window.__lovableEvents?.track?.("project.skilfut_website_click", properties);
-          sendToThirdPartyAnalytics("skilfut_website_click", properties);
-        } else {
-          const properties = { agency: agency.slug, placement };
-          window.__lovableEvents?.track?.("project.agency_website_click", properties);
-          sendToThirdPartyAnalytics("agency_website_click", properties);
-        }
+        const properties = { placement, page: "accueil" };
+        window.__lovableEvents?.track?.("project.skilfut_website_click", properties);
+        sendToThirdPartyAnalytics("skilfut_website_click", properties);
       }}
     >
       {children}

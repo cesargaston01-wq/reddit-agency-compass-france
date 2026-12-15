@@ -22,7 +22,8 @@ export interface Section {
 export interface Source {
   title: string;
   publisher: string;
-  url: string;
+  /** Absente pour une référence citée en texte, sans lien sortant. */
+  url?: string;
   /** Date de publication ou de mise à jour indiquée par la source, si elle en affiche une. */
   date?: string;
   /** Date ISO de consultation par la rédaction. */

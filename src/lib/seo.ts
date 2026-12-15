@@ -135,7 +135,7 @@ export function breadcrumbLd(path: string, crumbs: Crumb[]) {
 }
 
 /** Liste ordonnée sans note ni avis : le classement est éditorial. */
-export function itemListLd(path: string, name: string, items: { name: string; url: string }[]) {
+export function itemListLd(path: string, name: string, items: { name: string; url?: string }[]) {
   return {
     "@type": "ItemList",
     "@id": `${absoluteUrl(path)}#classement`,
@@ -146,7 +146,7 @@ export function itemListLd(path: string, name: string, items: { name: string; ur
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      url: item.url,
+      ...(item.url ? { url: item.url } : {}),
     })),
   };
 }

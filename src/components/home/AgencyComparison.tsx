@@ -63,9 +63,13 @@ export function AgencyComparison() {
                 <td data-label="Marché">{agency.market}</td>
                 <td data-label="Accompagnement">{agency.support}</td>
                 <td data-label="Site">
-                  <AgencyLink agency={agency} placement="tableau" className="link-ink whitespace-nowrap">
-                    {new URL(agency.url).hostname.replace(/^www\./, "")}
-                  </AgencyLink>
+                  {agency.relation === "edition" ? (
+                    <AgencyLink agency={agency} placement="tableau" className="link-ink whitespace-nowrap">
+                      {new URL(agency.url).hostname.replace(/^www\./, "")}
+                    </AgencyLink>
+                  ) : (
+                    <span className="whitespace-nowrap">{new URL(agency.url).hostname.replace(/^www\./, "")}</span>
+                  )}
                 </td>
               </tr>
             ))}

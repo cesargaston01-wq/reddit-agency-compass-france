@@ -119,43 +119,36 @@ export const S = {
   reddAgency: {
     title: "Redd Agency — page d'accueil",
     publisher: "Redd Agency",
-    url: "https://redd-agency.com/",
     accessed: A,
   },
   netcord: {
     title: "Agence Reddit : GEO, Ads et communautés de marque",
     publisher: "Netcord",
-    url: "https://netcord.fr/reddit/",
     accessed: A,
   },
   netcordSubreddit: {
     title: "Création et animation de subreddit de marque",
     publisher: "Netcord",
-    url: "https://netcord.fr/reddit/subreddit-de-marque/",
     accessed: A,
   },
   foundation: {
     title: "Reddit Organic & Paid Marketing Agency for Brands",
     publisher: "Foundation Marketing",
-    url: "https://foundationinc.co/services/reddit-agency",
     accessed: A,
   },
   recho: {
     title: "RECHO — Reddit Marketing Agency for Brands",
     publisher: "RECHO",
-    url: "https://recho.co/",
     accessed: A,
   },
   rechoAds: {
     title: "Reddit Advertising Agency & Reddit Ads Management",
     publisher: "RECHO",
-    url: "https://recho.co/services/reddit-advertising",
     accessed: A,
   },
   interteam: {
     title: "Reddit Ads Agency",
     publisher: "InterTeam Marketing",
-    url: "https://www.interteammarketing.com/services/reddit-ads-agency",
     accessed: A,
   },
 } satisfies Record<string, Source>;

@@ -20,7 +20,7 @@ export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: Pa
   const toc = [
     ...body.sections.map((section) => ({ id: section.id, title: section.title })),
     ...(body.faq.length ? [{ id: "faq", title: "Questions fréquentes" }] : []),
-    ...(body.sources.length ? [{ id: "sources", title: "Sources" }] : []),
+    ...(body.sources.length ? [{ id: "references", title: "Sources" }] : []),
   ];
 
   return (
@@ -91,8 +91,8 @@ export function ArticleLayout({ page, body, crumbs }: { page: PageMeta; body: Pa
           ) : null}
 
           {body.sources.length ? (
-            <section id="sources" aria-labelledby="sources-titre" className="mt-14">
-              <h2 id="sources-titre" className="mb-2 text-2xl font-bold">
+            <section id="references" aria-labelledby="references-titre" className="mt-14">
+              <h2 id="references-titre" className="mb-2 text-2xl font-bold">
                 Sources
               </h2>
               <p className="mb-5 text-sm text-muted-foreground">

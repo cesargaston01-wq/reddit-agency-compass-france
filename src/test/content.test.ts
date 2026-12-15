@@ -1,6 +1,10 @@
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 
 import { extractInternalLinks } from "@/components/content/RichText";
+import { SourceList } from "@/components/content/SourceList";
+import { AgencyComparison } from "@/components/home/AgencyComparison";
 import { SKILFUT } from "@/config/site";
 import { AGENCIES } from "@/content/agencies";
 import { HOME_FAQ } from "@/content/home";
@@ -47,6 +51,16 @@ describe("classement", () => {
   it("n'identifie que Skilfut comme participant à l'édition du média", () => {
     expect(AGENCIES.filter((agency) => agency.relation === "edition").map((agency) => agency.name)).toEqual(["Skilfut"]);
     expect(SKILFUT.website.url).toBe("https://skilfut.com/");
+  });
+
+  it("ne rend aucun lien vers les sites des cinq autres agences", () => {
+    const html = renderToStaticMarkup(createElement(AgencyComparison));
+    expect(html).toContain('href="https://skilfut.com/"');
+    for (const domain of ["redd-agency.com", "netcord.fr", "foundationinc.co", "recho.co", "interteammarketing.com"]) {
+      expect(html).toContain(domain);
+      expect(html).not.toContain(`href="https://${domain}`);
+      expect(html).not.toContain(`href="https://www.${domain}`);
+    }
   });
 
   it("utilise le titre et la description exacts de l'accueil", () => {
@@ -111,6 +125,11 @@ describe("contenus publiés", () => {
         expect(slug === "" || slug === "guides" || published.has(slug), `${page.slug} → ${link}`).toBe(true);
       }
       for (const slug of page.related) expect(published.has(slug), `${page.slug} lié à ${slug}`).toBe(true);
+
+      const sourcesHtml = renderToStaticMarkup(createElement(SourceList, { sources: body.sources }));
+      for (const domain of ["redd-agency.com", "netcord.fr", "foundationinc.co", "recho.co", "interteammarketing.com"]) {
+        expect(sourcesHtml, `${page.slug} ne doit pas lier ${domain}`).not.toContain(domain);
+      }
     }
     for (const link of HOME_FAQ.flatMap((item) => extractInternalLinks(item.a))) {
       expect(published.has(link.replace(/^\/|\/$/g, "")), link).toBe(true);

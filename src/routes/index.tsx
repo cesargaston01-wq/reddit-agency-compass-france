@@ -3,7 +3,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { FaqList } from "@/components/content/FaqList";
 import { SkilfutCta } from "@/components/content/SkilfutCta";
 import { AgencyComparison } from "@/components/home/AgencyComparison";
-import { AgencyLink } from "@/components/home/AgencyLink";
 import { SkilfutCard } from "@/components/home/SkilfutCard";
 import { Art } from "@/components/site/Art";
 import { PageLink } from "@/components/site/PageLink";
@@ -41,7 +40,10 @@ export const Route = createFileRoute("/")({
         itemListLd(
           "/",
           "Top 6 des agences Reddit en 2027",
-          AGENCIES.map((agency) => ({ name: agency.name, url: agency.url })),
+          AGENCIES.map((agency) => ({
+            name: agency.name,
+            ...(agency.relation === "edition" ? { url: agency.url } : {}),
+          })),
         ),
       ],
     }),
@@ -148,18 +150,9 @@ function Index() {
                     <dd className="inline">{agency.watch}</dd>
                   </div>
                 </dl>
-                <div className="mt-auto pt-6">
-                  <AgencyLink
-                    agency={agency}
-                    placement="carte"
-                    className="inline-flex min-h-11 items-center gap-2 rounded-full border border-foreground px-5 py-2.5 font-display text-sm font-semibold hover:bg-accent"
-                  >
-                    Site officiel <span aria-hidden="true">↗</span>
-                  </AgencyLink>
-                  <p className="mt-3 text-xs text-muted-foreground">
-                    Offre vérifiée le {formatDate(agency.verifiedAt)}.
-                  </p>
-                </div>
+                <p className="mt-auto pt-6 text-xs text-muted-foreground">
+                  Offre vérifiée le {formatDate(agency.verifiedAt)}.
+                </p>
               </article>
             </li>
           ))}
