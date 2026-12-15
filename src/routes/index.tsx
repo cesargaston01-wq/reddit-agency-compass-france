@@ -161,7 +161,7 @@ function Index() {
                     Site officiel <span aria-hidden="true">↗</span>
                   </AgencyLink>
                   <p className="mt-3 text-xs text-muted-foreground">
-                    Aucune relation commerciale. Offre vérifiée le {formatDate(agency.verifiedAt)}.
+                    Offre vérifiée le {formatDate(agency.verifiedAt)}.
                   </p>
                 </div>
               </article>

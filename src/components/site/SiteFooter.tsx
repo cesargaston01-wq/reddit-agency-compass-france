@@ -1,4 +1,4 @@
-import { SITE, SKILFUT } from "@/config/site";
+import { SITE } from "@/config/site";
 import { PUBLISHED_PAGES, getPage } from "@/content/registry";
 import { formatDate } from "@/lib/dates";
 
@@ -37,11 +37,7 @@ export function SiteFooter({ onOpenCookieSettings }: { onOpenCookieSettings: () 
           <Logo />
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">{SITE.tagline}.</p>
           <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Agence Reddit est un média édité avec{" "}
-            <a href={SKILFUT.website.url} rel="sponsored noopener" target="_blank" className="link-ink">
-              Skilfut
-            </a>
-            . Nos comparatifs sont des sélections éditoriales, pas des audits de performances.
+            Nos comparatifs sont des sélections éditoriales, pas des audits de performances.
           </p>
         </div>
         {COLUMNS.map((col) => (

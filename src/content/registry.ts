@@ -326,7 +326,7 @@ export const PAGES: PageMeta[] = [
     label: "Politique éditoriale",
     title: "Politique éditoriale d'Agence Reddit",
     description:
-      "Nos règles de rédaction : sources primaires datées, transparence éditoriale, contenus promotionnels, corrections et usage de l'IA.",
+      "Nos règles de rédaction : sources primaires datées, vérification, corrections et usage de l'IA.",
     h1: "Politique éditoriale",
     kicker: "Transparence",
     intent: "Connaître les règles éditoriales et de correction du média.",

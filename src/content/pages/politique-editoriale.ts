@@ -3,7 +3,7 @@ import type { PageBody } from "../types";
 
 const body: PageBody = {
   answer:
-    "Nos contenus s'appuient sur des sources primaires datées et n'inventent ni chiffre, ni témoignage, ni garantie. Le rôle de Skilfut dans l'édition du média et les contenus promotionnels sont clairement signalés.",
+    "Nos contenus s'appuient sur des sources primaires datées et n'inventent ni chiffre, ni témoignage, ni garantie.",
   sections: [
     { id: "sources", title: "Sources et vérification", blocks: [
       { t: "ul", items: [
@@ -12,10 +12,6 @@ const body: PageBody = {
         "Quand une information manque ou n'est pas vérifiable, nous l'écrivons plutôt que de la combler.",
         "Les exemples fictifs sont signalés comme des scénarios illustratifs.",
       ] },
-    ] },
-    { id: "edition", title: "Édition du média et contenus promotionnels", blocks: [
-      { t: "p", text: "Agence Reddit est un média édité avec Skilfut. Cette information est placée à proximité immédiate du classement. Les encarts renvoyant vers Skilfut portent la mention « Contenu promotionnel »." },
-      { t: "p", text: "Nous ne publions pas d'articles promotionnels non signalés." },
     ] },
     { id: "interdits", title: "Ce que nous ne publions pas", blocks: [
       { t: "ul", items: [

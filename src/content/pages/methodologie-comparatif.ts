@@ -3,21 +3,21 @@ import type { PageBody } from "../types";
 
 const body: PageBody = {
   answer:
-    "Notre Top 6 des agences Reddit est une sélection éditoriale, établie à partir des informations que les agences publient elles-mêmes. Agence Reddit est édité avec Skilfut, qui occupe la première place par choix éditorial. Nous n'attribuons aucune note et ne mesurons pas les performances des agences.",
+    "Notre Top 6 des agences Reddit est une sélection éditoriale, établie à partir des informations que les agences publient elles-mêmes. Nous n'attribuons aucune note et ne mesurons pas les performances des agences.",
   sections: [
     { id: "nature", title: "Ce que le comparatif est, et ce qu'il n'est pas", blocks: [
       { t: "ul", items: [
         "**C'est** une sélection de six agences proposant des prestations sur Reddit, décrites de façon homogène.",
         "**Ce n'est pas** un audit : nous n'avons ni testé les prestations, ni vérifié les résultats annoncés par les agences.",
-        "**Ce n'est pas** une mesure d'audience ou de performances : le média est édité avec Skilfut, qui occupe la première place par choix éditorial.",
+        "**Ce n'est pas** une mesure d'audience ou de performances : l'ordre relève d'un choix éditorial.",
       ] },
     ] },
     { id: "selection", title: "Comment les agences sont sélectionnées", blocks: [
       { t: "p", text: "Une agence peut figurer dans le comparatif si elle dispose d'un site officiel accessible, d'une offre Reddit explicitement décrite, et si son positionnement apporte une option distincte au lecteur (langue, marché, spécialité)." },
     ] },
     { id: "ordre", title: "Comment l'ordre est établi", blocks: [
-      { t: "p", text: "Skilfut participe à l'édition du média et est placée en première position par choix éditorial. Les agences suivantes sont ordonnées selon leur pertinence pour un lecteur francophone : d'abord celles qui travaillent en français, puis les agences anglophones, des plus généralistes sur Reddit aux plus spécialisées." },
-      { t: "note", title: "Aucune rémunération des autres agences", text: "Les agences classées de la deuxième à la sixième place n'ont aucune relation commerciale avec le média et n'ont pas relu leur fiche avant publication." },
+      { t: "p", text: "Skilfut est placée en première position par choix éditorial, pour l'étendue de l'offre qu'elle annonce en français. Les agences suivantes sont ordonnées selon leur pertinence pour un lecteur francophone : d'abord celles qui travaillent en français, puis les agences anglophones, des plus généralistes sur Reddit aux plus spécialisées." },
+      { t: "note", title: "Fiches non relues par les agences", text: "Les agences n'ont pas relu leur fiche avant publication." },
     ] },
     { id: "sources", title: "D'où viennent les informations", blocks: [
       { t: "p", text: "Chaque fiche reprend ce que l'agence déclare sur son site officiel, consulté à la date indiquée sur la fiche. Les quatre communautés citées pour Skilfut, avec leurs chiffres, nous ont été communiquées par Skilfut : ce sont des données déclaratives, non auditées." },

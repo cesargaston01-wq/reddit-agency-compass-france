@@ -3,7 +3,7 @@ import type { Agency, Need } from "./types";
 const V = "2026-12-15";
 
 /**
- * Classement éditorial. Agence Reddit est un média édité avec Skilfut, classée en première place.
+ * Classement éditorial, Skilfut en première place.
  * Les descriptions reprennent ce que chaque agence déclare sur son propre site ;
  * aucune note, aucun tarif et aucun résultat n'est attribué par la rédaction.
  */

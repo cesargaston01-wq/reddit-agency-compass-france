@@ -14,22 +14,21 @@ interface Props {
 const BUTTON =
   "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-base font-semibold transition-transform hover:-translate-y-0.5";
 
-/** Encart promotionnel Skilfut : toujours identifié comme tel, liens en rel="sponsored". */
+/** Encart renvoyant vers Skilfut (liens en rel="sponsored", sans libellé visible). */
 export function SkilfutCta({ placement, page, title, text, tone = "soft" }: Props) {
   const dark = tone === "dark";
   const properties = { placement, page };
 
   return (
     <aside
-      aria-label="Contenu promotionnel Skilfut"
+      aria-label="Skilfut"
       className={
         dark
           ? "rounded-3xl bg-foreground p-7 text-background md:p-12"
           : "rounded-3xl border border-foreground bg-accent p-6 md:p-8"
       }
     >
-      <p className={dark ? "kicker text-primary" : "kicker"}>Contenu promotionnel</p>
-      <p className={`mt-3 font-display font-bold ${dark ? "text-3xl md:text-4xl" : "text-2xl"}`}>{title}</p>
+      <p className={`font-display font-bold ${dark ? "text-3xl md:text-4xl" : "text-2xl"}`}>{title}</p>
       <p className={`mt-3 max-w-2xl text-base leading-relaxed ${dark ? "text-background/80" : "text-foreground"}`}>{text}</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <a

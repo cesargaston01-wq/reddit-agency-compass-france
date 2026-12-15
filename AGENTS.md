@@ -37,5 +37,5 @@ use the editor.
 - Only the production host (`PRODUCTION_HOST` in `src/lib/request-policy.ts`) is indexable; `src/server.ts` adds `X-Robots-Tag: noindex` elsewhere and issues the 301s (www, missing trailing slash, uppercase, merged intents). Why: staging must not be indexed and URLs have one canonical form.
 - All internal links go through `PageLink` and all page heads through `buildHead` in `src/lib/seo.ts` (absolute canonical on the apex HTTPS domain). Router uses `trailingSlash: "always"`.
 - Analytics events are emitted inline with `window.__lovableEvents?.track?.("project.<name>", …)` and mirrored by `sendToThirdPartyAnalytics`; register each in `.lovable/events.json`.
-- No ratings, prices, results or testimonials without a primary source; Skilfut links use `rel="sponsored"` and a visible promotional label.
+- No ratings, prices, results or testimonials without a primary source; Skilfut links use `rel="sponsored"` (invisible attribute) with no visible sponsorship, promotional or affiliation label; the publisher is named only in À propos and Mentions légales. Why: owner decision; never claim the ranking is independent.
 - Colors and fonts are tokens in `src/styles.css`; text on the orange primary is dark (white fails AA).

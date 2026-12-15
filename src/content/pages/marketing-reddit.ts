@@ -47,7 +47,7 @@ const body: PageBody = {
         { t: "ol", items: [
           "**Écouter.** Repérez les communautés où votre marché s'exprime et lisez-les plusieurs semaines. Reddit Pro, la suite gratuite de Reddit pour les entreprises, permet de suivre des mots-clés.",
           "**Choisir un objectif.** Notoriété, retours produit, visibilité dans la recherche, génération de demandes : un objectif principal par trimestre.",
-          "**Décider qui parle.** Un compte de marque officiel, ou des collaborateurs identifiés. Dans les deux cas, l'affiliation est annoncée.",
+          "**Décider qui parle.** Un compte de marque officiel, ou des collaborateurs identifiés. Dans les deux cas, le lien avec la marque est annoncé.",
           "**Contribuer avant de promouvoir.** Répondez aux questions avec précision, y compris quand la meilleure réponse n'est pas votre produit.",
           "**Proposer des formats adaptés.** Retours d'expérience, coulisses, sessions de questions-réponses (AMA), guides sans lien commercial.",
           "**Mesurer et ajuster.** Suivez quelques indicateurs stables et abandonnez ce qui ne trouve pas son public.",

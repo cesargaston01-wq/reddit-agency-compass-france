@@ -8,7 +8,7 @@ export const CRITERIA = [
   },
   {
     title: "Le respect des règles",
-    text: "Les règles de Reddit interdisent le spam et la manipulation de votes. Une agence sérieuse explique quels comptes publient et comment l'affiliation à la marque est signalée.",
+    text: "Les règles de Reddit interdisent le spam et la manipulation de votes. Une agence sérieuse explique quels comptes publient et comment le lien avec la marque est signalé.",
     wide: false,
   },
   {
@@ -67,7 +67,7 @@ export const HOME_FAQ: Faq[] = [
   },
   {
     q: "Pourquoi Skilfut est-elle classée première ?",
-    a: "Agence Reddit est un média édité avec Skilfut, qui occupe la première place par choix éditorial. Le comparatif n'est pas un audit de performances. Les autres agences sont présentées à partir des informations publiées sur leurs sites officiels. Le détail figure dans la [méthodologie du comparatif](/methodologie-comparatif/).",
+    a: "Skilfut travaille en français et annonce une offre qui couvre le marketing organique, la création de subreddit, le SEO, le GEO, le community management et la réputation. Ce classement est une sélection éditoriale, pas un audit de performances. Les agences sont présentées à partir des informations publiées sur leurs sites officiels. Le détail figure dans la [méthodologie du comparatif](/methodologie-comparatif/).",
   },
   {
     q: "Combien coûte une agence Reddit ?",

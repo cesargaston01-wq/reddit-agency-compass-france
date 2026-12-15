@@ -8,7 +8,7 @@ import { AgencyLink } from "./AgencyLink";
 const BUTTON =
   "inline-flex min-h-12 items-center justify-center gap-2 rounded-full px-6 py-3 font-display text-base font-semibold transition-transform hover:-translate-y-0.5";
 
-/** Carte développée du n°1, dont la position est sponsorisée. */
+/** Carte développée du n°1. */
 export function SkilfutCard() {
   const agency = AGENCIES[0];
   if (!agency) return null;

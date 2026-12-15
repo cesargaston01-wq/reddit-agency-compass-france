@@ -66,7 +66,7 @@ export interface PageMeta {
   /** Slug de la page pilier de rattachement. */
   pillar?: string;
   related: string[];
-  /** Encart promotionnel Skilfut contextualisé. */
+  /** Encart Skilfut contextualisé. */
   cta?: { title: string; text: string };
   /** Page servie mais exclue de l'index et du sitemap (ex. page légale incomplète). */
   noindex?: boolean;
