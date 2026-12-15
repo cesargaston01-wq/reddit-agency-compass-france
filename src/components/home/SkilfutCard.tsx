@@ -31,6 +31,9 @@ export function SkilfutCard() {
           </h3>
           <p className="mt-1 font-display text-lg text-brand-ink">{agency.specialty}</p>
           <p className="mt-4 text-base leading-relaxed">{agency.summary}</p>
+          <p className="mt-4 rounded-xl border border-primary bg-accent px-4 py-3 font-display font-semibold">
+            Skilfut gère aussi vos campagnes Reddit Ads.
+          </p>
 
           <h4 className="kicker mt-7">Prestations</h4>
           <ul className="mt-3 flex flex-wrap gap-2">
